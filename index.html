@@ -66,6 +66,7 @@ tr:last-child td{border-bottom:none}
 .prog-h{display:flex;justify-content:space-between;font-size:11px;color:var(--i2);margin-bottom:8px;font-weight:600}
 .bar{height:12px;background:var(--c3);border-radius:8px;overflow:hidden}
 .bar i{display:block;height:100%;width:50%;background:#000}
+.bar i.b2{width:56.8%}
 .prog-f{display:flex;justify-content:space-between;font-size:10px;color:var(--i3);margin-top:6px}
 @media(max-width:700px){.kpis{grid-template-columns:repeat(2,1fr)}.g2,.db-g{grid-template-columns:1fr}.pane{padding:12px}.hdr-t{flex-direction:column;align-items:flex-start;gap:8px}.hdr-m{text-align:left}}
 </style>
@@ -81,8 +82,8 @@ tr:last-child td{border-bottom:none}
   <div class="kpi"><div class="kl">Ventas Totales</div><div class="kv">$436.000</div><div class="kd">1 iPhone vendido</div></div>
   <div class="kpi"><div class="kl">Utilidad Neta</div><div class="kv">$166.000</div><div class="kd">Margen 38,1% · ROI 61,5%</div></div>
   <div class="kpi"><div class="kl">Caja Actual</div><div class="kv">$436.000</div><div class="kd">Calculada · pendiente verificar</div></div>
-  <div class="kpi"><div class="kl">Inventario</div><div class="kv">50 uds.</div><div class="kd">1 iPhone · 48 accesorios · 1 repuesto</div></div>
-  <div class="kpi"><div class="kl">Deudas</div><div class="kv">$0</div><div class="kd">Sin obligaciones</div></div>
+  <div class="kpi"><div class="kl">Inventario</div><div class="kv">$243.000</div><div class="kd">48 accesorios valorados · 50 uds. en total</div></div>
+  <div class="kpi"><div class="kl">Patrimonio</div><div class="kv">$679.000</div><div class="kd">Sin deudas</div></div>
 </div>
 <div class="tabs">
   <div class="tab on" onclick="S('db')">Resumen</div>
@@ -103,27 +104,27 @@ tr:last-child td{border-bottom:none}
   <div class="db-g">
     <div class="db-c"><div class="db-l">iPhones Vendidos</div><div class="db-v">1</div><div class="db-s">iPhone 11</div></div>
     <div class="db-c"><div class="db-l">iPhones en Stock</div><div class="db-v">1</div><div class="db-s">iPhone 11 · precio objetivo $450.000</div></div>
-    <div class="db-c"><div class="db-l">Accesorios en Stock</div><div class="db-v">48</div><div class="db-s">13 cargadores/cables · 35 vidrios</div></div>
+    <div class="db-c"><div class="db-l">Accesorios en Stock</div><div class="db-v">48</div><div class="db-s">13 cargadores/cables · 35 vidrios · $243.000 al costo</div></div>
     <div class="db-c"><div class="db-l">Costo del iPhone Vendido</div><div class="db-v">$270.000</div><div class="db-s">Costo de adquisición</div></div>
     <div class="db-c"><div class="db-l">Precio de Venta</div><div class="db-v">$436.000</div><div class="db-s">Cobrado</div></div>
     <div class="db-c"><div class="db-l">Utilidad por Equipo</div><div class="db-v">$166.000</div><div class="db-s">38,1% sobre el precio de venta</div></div>
     <div class="db-c"><div class="db-l">ROI sobre el Costo</div><div class="db-v">61,5%</div><div class="db-s">$166.000 ÷ $270.000</div></div>
     <div class="db-c"><div class="db-l">Pasivos</div><div class="db-v">$0</div><div class="db-s">Sin deudas ni cuentas por pagar</div></div>
-    <div class="db-c"><div class="db-l">Patrimonio</div><div class="db-v">$436.000</div><div class="db-s">Capital $270.000 + Utilidad $166.000</div></div>
+    <div class="db-c"><div class="db-l">Patrimonio</div><div class="db-v">$679.000</div><div class="db-s">Capital $513.000 + Utilidad $166.000</div></div>
   </div>
   <div class="box">
-    <div class="bh">Pendiente de Valorar <em>Inventario sin costo registrado</em></div>
+    <div class="bh">Valoración del Inventario <em>Costos registrados vs. pendientes</em></div>
     <table>
       <thead><tr><th style="text-align:left">Concepto</th><th>Unidades</th><th>Costo registrado</th><th>Valor de venta estimado</th></tr></thead>
       <tbody>
       <tr><td>iPhone 11 en stock</td><td class="r">1</td><td class="r mu">por definir</td><td class="r">$450.000</td></tr>
-      <tr><td>Cargadores, marranitos y cables</td><td class="r">13</td><td class="r mu">por definir</td><td class="r mu">por definir</td></tr>
-      <tr><td>Vidrios templados</td><td class="r">35</td><td class="r mu">por definir</td><td class="r mu">por definir</td></tr>
+      <tr><td>Cargadores, marranitos y cables</td><td class="r">13</td><td class="r">$138.000</td><td class="r mu">por definir</td></tr>
+      <tr><td>Vidrios templados</td><td class="r">35</td><td class="r">$105.000</td><td class="r mu">por definir</td></tr>
       <tr><td>Repuesto: puerto de carga iPhone 11</td><td class="r">1</td><td class="r mu">por definir</td><td class="r mu">no aplica</td></tr>
-      <tr class="rtot"><td><strong>TOTAL</strong></td><td class="r"><strong>50</strong></td><td class="r"><strong>$0</strong></td><td class="r"><strong>$450.000+</strong></td></tr>
+      <tr class="rtot"><td><strong>TOTAL</strong></td><td class="r"><strong>50</strong></td><td class="r"><strong>$243.000</strong></td><td class="r"><strong>$450.000+</strong></td></tr>
       </tbody>
     </table>
-    <div class="note">Para valorar el inventario faltan los costos de compra de cada ítem. Al registrarlos, el balance y la utilidad potencial se actualizan automáticamente en la próxima versión.</div>
+    <div class="note">Los $243.000 de los accesorios se distribuyeron con costos unitarios estimados (ver pestaña Inventario). Faltan por registrar el costo del iPhone 11 en stock y el del repuesto, y los precios de venta de los accesorios.</div>
   </div>
 </div>
 
@@ -141,25 +142,38 @@ tr:last-child td{border-bottom:none}
     <div class="note">El iPhone 11 en stock se piensa vender en $450.000. Cuando se registre su costo de compra, se calcula la utilidad esperada.</div>
   </div>
   <div class="box">
-    <div class="bh">Accesorios <em>48 unidades</em></div>
+    <div class="bh">Accesorios <em>48 unidades · $243.000 al costo</em></div>
     <table>
-      <thead><tr><th style="text-align:left">Categoría</th><th style="text-align:left">Producto</th><th>Cantidad</th><th>Costo unit.</th><th>Valor al costo</th></tr></thead>
+      <thead><tr><th style="text-align:left">Categoría</th><th style="text-align:left">Producto</th><th>Cantidad</th><th>Costo unit. (est.)</th><th>Valor al costo</th></tr></thead>
       <tbody>
       <tr class="rg"><td colspan="5">Cargadores y cables</td></tr>
-      <tr><td>Cargador</td><td>Cargador Apple Lightning genérico (completo)</td><td class="r">8</td><td class="r mu">por definir</td><td class="r">$0</td></tr>
-      <tr><td>Cargador</td><td>Marranito (cabeza del cargador, suelto)</td><td class="r">2</td><td class="r mu">por definir</td><td class="r">$0</td></tr>
-      <tr><td>Cable</td><td>Cable tipo Lightning</td><td class="r">2</td><td class="r mu">por definir</td><td class="r">$0</td></tr>
-      <tr><td>Cable</td><td>Cable tipo C</td><td class="r">1</td><td class="r mu">por definir</td><td class="r">$0</td></tr>
-      <tr class="rsub"><td colspan="2"><strong>Subtotal cargadores y cables</strong></td><td class="r"><strong>13</strong></td><td></td><td class="r"><strong>$0</strong></td></tr>
+      <tr><td>Cargador</td><td>Cargador Apple Lightning genérico (completo)</td><td class="r">8</td><td class="r">$13.500</td><td class="r">$108.000</td></tr>
+      <tr><td>Cargador</td><td>Marranito (cabeza del cargador, suelto)</td><td class="r">2</td><td class="r">$6.000</td><td class="r">$12.000</td></tr>
+      <tr><td>Cable</td><td>Cable tipo Lightning</td><td class="r">2</td><td class="r">$6.000</td><td class="r">$12.000</td></tr>
+      <tr><td>Cable</td><td>Cable tipo C</td><td class="r">1</td><td class="r">$6.000</td><td class="r">$6.000</td></tr>
+      <tr class="rsub"><td colspan="2"><strong>Subtotal cargadores y cables</strong></td><td class="r"><strong>13</strong></td><td></td><td class="r"><strong>$138.000</strong></td></tr>
       <tr class="rg"><td colspan="5">Vidrios templados</td></tr>
-      <tr><td>Vidrio</td><td>iPhone 13</td><td class="r">9</td><td class="r mu">por definir</td><td class="r">$0</td></tr>
-      <tr><td>Vidrio</td><td>iPhone 12 <span class="mu">(también sirve al 12 Pro)</span></td><td class="r">15</td><td class="r mu">por definir</td><td class="r">$0</td></tr>
-      <tr><td>Vidrio</td><td>iPhone 11 <span class="mu">(también sirve al XR)</span></td><td class="r">11</td><td class="r mu">por definir</td><td class="r">$0</td></tr>
-      <tr class="rsub"><td colspan="2"><strong>Subtotal vidrios templados</strong></td><td class="r"><strong>35</strong></td><td></td><td class="r"><strong>$0</strong></td></tr>
-      <tr class="rtot"><td colspan="2"><strong>TOTAL ACCESORIOS</strong></td><td class="r"><strong>48</strong></td><td></td><td class="r"><strong>$0</strong></td></tr>
+      <tr><td>Vidrio</td><td>iPhone 13</td><td class="r">9</td><td class="r">$3.000</td><td class="r">$27.000</td></tr>
+      <tr><td>Vidrio</td><td>iPhone 12 <span class="mu">(también sirve al 12 Pro)</span></td><td class="r">15</td><td class="r">$3.000</td><td class="r">$45.000</td></tr>
+      <tr><td>Vidrio</td><td>iPhone 11 <span class="mu">(también sirve al XR)</span></td><td class="r">11</td><td class="r">$3.000</td><td class="r">$33.000</td></tr>
+      <tr class="rsub"><td colspan="2"><strong>Subtotal vidrios templados</strong></td><td class="r"><strong>35</strong></td><td></td><td class="r"><strong>$105.000</strong></td></tr>
+      <tr class="rtot"><td colspan="2"><strong>TOTAL ACCESORIOS</strong></td><td class="r"><strong>48</strong></td><td></td><td class="r"><strong>$243.000</strong></td></tr>
       </tbody>
     </table>
-    <div class="note">Cobertura de vidrios por modelo: iPhone 13 → 9 · iPhone 12 y 12 Pro → 15 · iPhone 11 y XR → 11. Los cargadores completos y los marranitos sueltos se llevan por separado porque se venden de forma distinta.</div>
+    <div class="note">Cobertura de vidrios por modelo: iPhone 13 → 9 · iPhone 12 y 12 Pro → 15 · iPhone 11 y XR → 11. Los costos unitarios son estimados: el total real de $243.000 se repartió según el precio relativo habitual de cada producto. Si se conocen los precios reales de compra, se reemplazan.</div>
+  </div>
+  <div class="box">
+    <div class="bh">Distribución del Costo <em>Total pagado: $243.000</em></div>
+    <table>
+      <thead><tr><th style="text-align:left">Grupo</th><th>Unidades</th><th>Costo total</th><th>% del costo</th><th>Costo promedio por unidad</th></tr></thead>
+      <tbody>
+      <tr><td>Cargadores, marranitos y cables</td><td class="r">13</td><td class="r">$138.000</td><td class="r">56,8%</td><td class="r">$10.615</td></tr>
+      <tr><td>Vidrios templados</td><td class="r">35</td><td class="r">$105.000</td><td class="r">43,2%</td><td class="r">$3.000</td></tr>
+      <tr class="rtot"><td><strong>TOTAL</strong></td><td class="r"><strong>48</strong></td><td class="r"><strong>$243.000</strong></td><td class="r"><strong>100%</strong></td><td class="r"><strong>$5.063</strong></td></tr>
+      </tbody>
+    </table>
+    <div class="bar" style="margin:12px 16px 4px"><i class="b2"></i></div>
+    <div class="prog-f" style="padding:0 16px 12px"><span>Cargadores y cables 56,8%</span><span>Vidrios 43,2%</span></div>
   </div>
   <div class="box">
     <div class="bh">Repuestos <em>No son inventario de venta</em></div>
@@ -194,11 +208,13 @@ tr:last-child td{border-bottom:none}
       <tr><td>Saldo inicial</td><td class="r">$0</td></tr>
       <tr><td class="i1">+ Aporte de capital (supuesto, para comprar el iPhone vendido)</td><td class="r">+$270.000</td></tr>
       <tr><td class="i1">− Compra iPhone 11 (el que se vendió)</td><td class="r">($270.000)</td></tr>
+      <tr><td class="i1">+ Aporte de capital (supuesto, para comprar cargadores, cables y vidrios)</td><td class="r">+$243.000</td></tr>
+      <tr><td class="i1">− Compra de cargadores, cables y vidrios</td><td class="r">($243.000)</td></tr>
       <tr><td class="i1">+ Cobro venta iPhone 11</td><td class="r">+$436.000</td></tr>
       <tr class="rfin"><td><strong>SALDO DE CAJA (calculado)</strong></td><td class="r"><strong>$436.000</strong></td></tr>
       </tbody>
     </table>
-    <div class="note">Los demás ítems del inventario (iPhone 11 en stock, accesorios y repuesto) no tienen movimiento de caja registrado porque aún no se conoce su costo ni cómo se pagaron.</div>
+    <div class="note">Se asume que la compra de los accesorios se financió con un aporte de capital de $243.000, por lo que no afecta la caja. Si se pagó con el dinero de la venta del iPhone, la caja sería $193.000 y el capital $270.000. El iPhone 11 en stock y el repuesto no tienen movimiento registrado porque aún no se conoce su costo.</div>
   </div>
 </div>
 
@@ -213,11 +229,11 @@ tr:last-child td{border-bottom:none}
         <tr class="rsub"><td><strong>Total Activo Corriente</strong></td><td class="r"><strong>$436.000</strong></td></tr>
         <tr class="rg"><td colspan="2">Inventarios <span style="letter-spacing:0;text-transform:none;color:var(--i3)">Nota 4</span></td></tr>
         <tr><td class="i1">iPhone 11 en stock — 1 ud. <span class="chip cd">costo por definir</span></td><td class="r">$0</td></tr>
-        <tr><td class="i1">Cargadores, marranitos y cables — 13 uds. <span class="chip cd">costo por definir</span></td><td class="r">$0</td></tr>
-        <tr><td class="i1">Vidrios templados — 35 uds. <span class="chip cd">costo por definir</span></td><td class="r">$0</td></tr>
+        <tr><td class="i1">Cargadores, marranitos y cables — 13 uds.</td><td class="r">$138.000</td></tr>
+        <tr><td class="i1">Vidrios templados — 35 uds.</td><td class="r">$105.000</td></tr>
         <tr><td class="i1">Repuestos — puerto de carga iPhone 11 — 1 ud. <span class="chip cd">costo por definir</span></td><td class="r">$0</td></tr>
-        <tr class="rsub"><td><strong>Total Inventarios</strong></td><td class="r"><strong>$0</strong></td></tr>
-        <tr class="rfin"><td><strong>TOTAL ACTIVOS</strong></td><td class="r"><strong>$436.000</strong></td></tr>
+        <tr class="rsub"><td><strong>Total Inventarios</strong></td><td class="r"><strong>$243.000</strong></td></tr>
+        <tr class="rfin"><td><strong>TOTAL ACTIVOS</strong></td><td class="r"><strong>$679.000</strong></td></tr>
       </tbody></table>
     </div>
     <div class="box box0">
@@ -227,12 +243,12 @@ tr:last-child td{border-bottom:none}
         <tr><td class="i1">Sin obligaciones financieras ni cuentas por pagar</td><td class="r mu">$0</td></tr>
         <tr class="rsub"><td><strong>Total Pasivos</strong></td><td class="r"><strong>$0</strong></td></tr>
         <tr class="rg"><td colspan="2">Patrimonio <span style="letter-spacing:0;text-transform:none;color:var(--i3)">Nota 6</span></td></tr>
-        <tr><td class="i1">Capital aportado (supuesto)</td><td class="r">$270.000</td></tr>
+        <tr><td class="i1">Capital aportado (supuesto)</td><td class="r">$513.000</td></tr>
         <tr><td class="i1">Utilidad Acumulada</td><td class="r"><strong>$166.000</strong></td></tr>
-        <tr class="rsub"><td><strong>Total Patrimonio</strong></td><td class="r"><strong>$436.000</strong></td></tr>
-        <tr class="rfin"><td><strong>TOTAL PAS. + PATRIMONIO</strong></td><td class="r"><strong>$436.000</strong></td></tr>
+        <tr class="rsub"><td><strong>Total Patrimonio</strong></td><td class="r"><strong>$679.000</strong></td></tr>
+        <tr class="rfin"><td><strong>TOTAL PAS. + PATRIMONIO</strong></td><td class="r"><strong>$679.000</strong></td></tr>
       </tbody></table>
-      <div class="chk"><span>$436.000 = $0 + $436.000</span><span>✓ CUADRA</span></div>
+      <div class="chk"><span>$679.000 = $0 + $679.000</span><span>✓ CUADRA</span></div>
     </div>
   </div>
 </div>
@@ -254,19 +270,20 @@ tr:last-child td{border-bottom:none}
       <tr class="rsub"><td colspan="2"><strong>Total Gastos Operacionales</strong></td><td class="r"><strong>$0</strong></td></tr>
       <tr class="rfin"><td colspan="2"><strong>UTILIDAD NETA ACUMULADA</strong></td><td class="r"><strong>$166.000</strong></td></tr>
     </tbody></table>
-    <div class="note">ROI de 61,5% sobre el costo del equipo vendido ($166.000 ÷ $270.000). La utilidad aún no incluye costos de accesorios, repuestos ni gastos de operación, porque no se han registrado.</div>
+    <div class="note">ROI de 61,5% sobre el costo del equipo vendido ($166.000 ÷ $270.000). Los $243.000 invertidos en accesorios están en inventario y pasarán a costo de ventas a medida que se vendan. La utilidad aún no incluye gastos de operación, porque no se han registrado.</div>
   </div>
 </div>
 
 <!-- NOTAS -->
 <div class="pane" id="tab-no">
   <div class="nota"><div class="nh"><span><span class="nn">NOTA 1</span>Información General</span></div><div class="nb2">MyLion es un negocio de reventa de iPhones y accesorios que inicia operaciones en diciembre de 2026, partiendo de cero. Maneja equipos (iPhones), accesorios (cargadores, cables y vidrios templados) y un repuesto. Fecha de corte: 21 de diciembre de 2026.</div></div>
-  <div class="nota"><div class="nh"><span><span class="nn">NOTA 2</span>Políticas Contables</span></div><div class="nb2"><strong>Base:</strong> NIIF para Pymes. <strong>Moneda:</strong> COP. <strong>Inventarios:</strong> se registran al costo de adquisición por unidad; los ítems cuyo costo aún no se conoce se llevan en unidades con valor $0 hasta que se defina. <strong>Ingresos:</strong> reconocidos al momento de la venta. <strong>Repuestos:</strong> se mantienen aparte del inventario de venta y su costo se carga al equipo en que se usen.</div></div>
-  <div class="nota"><div class="nh"><span><span class="nn">NOTA 3</span>Caja y Equivalentes</span><span>$436.000</span></div><div class="nb2">Saldo calculado: aporte de capital supuesto de $270.000, menos $270.000 de compra del iPhone 11 vendido, más $436.000 del cobro de su venta = <strong>$436.000</strong>. Se asume que la venta fue cobrada en su totalidad. Saldo pendiente de verificar.</div></div>
-  <div class="nota"><div class="nh"><span><span class="nn">NOTA 4</span>Inventarios</span><span>50 unidades</span></div><div class="nb2"><strong>Equipos:</strong> 1 iPhone 11 en stock, precio objetivo $450.000. <strong>Cargadores y cables (13):</strong> 8 cargadores Apple Lightning genéricos completos, 2 marranitos (cabezas de cargador sueltas), 2 cables Lightning y 1 cable tipo C. <strong>Vidrios templados (35):</strong> 9 de iPhone 13, 15 de iPhone 12 (compatibles con 12 Pro) y 11 de iPhone 11 (compatibles con XR). <strong>Repuestos (1):</strong> puerto de carga de iPhone 11. Ningún ítem tiene aún costo registrado, por lo que el inventario se presenta con valor $0.</div></div>
+  <div class="nota"><div class="nh"><span><span class="nn">NOTA 2</span>Políticas Contables</span></div><div class="nb2"><strong>Base:</strong> NIIF para Pymes. <strong>Moneda:</strong> COP. <strong>Inventarios:</strong> se registran al costo de adquisición por unidad; cuando se compra un lote a un precio total, el costo se distribuye entre los ítems según su precio relativo habitual. Los ítems cuyo costo aún no se conoce se llevan en unidades con valor $0 hasta que se defina. <strong>Ingresos:</strong> reconocidos al momento de la venta. <strong>Repuestos:</strong> se mantienen aparte del inventario de venta y su costo se carga al equipo en que se usen.</div></div>
+  <div class="nota"><div class="nh"><span><span class="nn">NOTA 3</span>Caja y Equivalentes</span><span>$436.000</span></div><div class="nb2">Saldo calculado: aportes de capital supuestos por $513.000 ($270.000 para el iPhone vendido y $243.000 para los accesorios), menos $513.000 de compras, más $436.000 del cobro de la venta del iPhone 11 = <strong>$436.000</strong>. Se asume que la venta fue cobrada en su totalidad. Saldo pendiente de verificar.</div></div>
+  <div class="nota"><div class="nh"><span><span class="nn">NOTA 4</span>Inventarios</span><span>$243.000 · 50 unidades</span></div><div class="nb2"><strong>Equipos:</strong> 1 iPhone 11 en stock, precio objetivo $450.000, costo por definir. <strong>Cargadores y cables (13 uds., $138.000):</strong> 8 cargadores Apple Lightning genéricos completos a $13.500 ($108.000), 2 marranitos a $6.000 ($12.000), 2 cables Lightning a $6.000 ($12.000) y 1 cable tipo C a $6.000. <strong>Vidrios templados (35 uds., $105.000):</strong> 9 de iPhone 13, 15 de iPhone 12 (compatibles con 12 Pro) y 11 de iPhone 11 (compatibles con XR), todos a $3.000. <strong>Repuestos (1):</strong> puerto de carga de iPhone 11, costo por definir. Los costos unitarios de los accesorios son estimados: el total real pagado fue de $243.000 y se distribuyó entre los ítems.</div></div>
   <div class="nota"><div class="nh"><span><span class="nn">NOTA 5</span>Repuestos</span></div><div class="nb2">El puerto de carga de iPhone 11 se inventarió como repuesto, separado del inventario de venta, porque solo se usa si surge una venta o si un equipo disponible requiere esa reparación. Su costo se debe registrar para poder cargarlo al equipo correspondiente cuando se utilice.</div></div>
-  <div class="nota"><div class="nh"><span><span class="nn">NOTA 6</span>Patrimonio y Supuestos</span><span>$436.000</span></div><div class="nb2">El patrimonio incluye un capital aportado de $270.000, supuesto como el monto necesario para financiar el iPhone 11 vendido, más la utilidad acumulada de $166.000. El capital real aportado por los socios y la forma en que se pagaron los demás ítems del inventario deben confirmarse; al registrarlos, el capital y el balance se ajustarán. No se ha definido distribución entre socios.</div></div>
-  <div class="nota"><div class="nh"><span><span class="nn">NOTA 7</span>Pendientes por Definir</span></div><div class="nb2">1) Costo de compra del iPhone 11 en stock, de cada accesorio y del repuesto. 2) Precio de venta de cada accesorio. 3) Fecha exacta de la venta del iPhone 11 y forma de pago. 4) Capital aportado por los socios. 5) Comisiones, envíos y otros gastos operacionales, si los hay. 6) Control por unidad o por lote de los vidrios y cargadores para saber el costo exacto de cada uno.</div></div>
+  <div class="nota"><div class="nh"><span><span class="nn">NOTA 6</span>Patrimonio y Supuestos</span><span>$679.000</span></div><div class="nb2">El patrimonio incluye un capital aportado de $513.000, supuesto como el monto necesario para financiar el iPhone 11 vendido ($270.000) y los accesorios ($243.000), más la utilidad acumulada de $166.000. El capital real aportado por los socios y la forma en que se pagó cada compra deben confirmarse; si los accesorios se pagaron con el dinero de la venta, la caja sería $193.000 y el capital $270.000. No se ha definido distribución entre socios.</div></div>
+  <div class="nota"><div class="nh"><span><span class="nn">NOTA 7</span>Pendientes por Definir</span></div><div class="nb2">1) Costo de compra del iPhone 11 en stock y del repuesto. 2) Costos reales por unidad de los accesorios (hoy estimados dentro del total de $243.000). 3) Precio de venta de cada accesorio. 4) Fecha exacta de la venta del iPhone 11 y forma de pago. 5) Capital aportado por los socios. 6) Comisiones, envíos y otros gastos operacionales, si los hay.</div></div>
+  <div class="nota"><div class="nh"><span><span class="nn">NOTA 8</span>Método de Distribución del Costo</span><span>$243.000</span></div><div class="nb2">El lote de cargadores, cables y vidrios costó $243.000 en total. Para asignar un costo a cada ítem se usaron precios relativos habituales: cargador completo $13.500, marranito $6.000, cable Lightning $6.000, cable tipo C $6.000 y vidrio templado $3.000 (igual para todos los modelos). La suma es exactamente $243.000: $108.000 + $12.000 + $12.000 + $6.000 + $105.000. Al conocerse los precios reales de compra se reemplazan estos valores, sin que cambie el total del lote.</div></div>
 </div>
 
 <script>
