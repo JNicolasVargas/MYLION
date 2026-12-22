@@ -3,45 +3,38 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Penthouse · Estados Financieros</title>
+<title>MyLion · Estados Financieros</title>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{
-  --bg:#f5f2ea;--card:#fffdf8;--c2:#f1ede2;--c3:#e8e2d3;
-  --bd:#d9d0bb;--bd2:#e7e0cf;
-  --ink:#14213d;--i2:#4a5163;--i3:#8b8f9c;
-  --Au:#b08d4a;--Aubg:#faf5e8;--Aubd:#e3cf9d;
-  --G:#1f6b4a;--Gbg:#eef7f1;--Gbd:#9fd3b5;
-  --R:#8c2f39;--Rbg:#fbeff0;--Rbd:#e6aab0;
-  --W:#9a6b1a;--Wbg:#fdf6e3;--Wbd:#ecd48a;
-  --B:#1d3b6b;--Bbg:#edf2fa;--Bbd:#a9bfe3;
-  --O:#9a4a1a;--Obg:#fff4e6;--Obd:#f0c18a;
+  --bg:#f4f4f4;--card:#ffffff;--c2:#f0f0f0;--c3:#e3e3e3;
+  --bd:#cfcfcf;--bd2:#e8e8e8;
+  --ink:#0a0a0a;--i2:#454545;--i3:#8a8a8a;
 }
 body{background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif;font-size:13px;min-height:100vh}
-.hdr{background:linear-gradient(135deg,#0d1730,#14213d);color:#fff;padding:0 28px;border-bottom:3px solid var(--Au)}
+.hdr{background:#000;color:#fff;padding:0 28px;border-bottom:3px solid #fff;outline:1px solid #000}
 .hdr-t{display:flex;justify-content:space-between;align-items:center;padding:18px 0 14px}
-.hdr-t h1{font-family:'Playfair Display',serif;font-size:24px;font-weight:700;letter-spacing:1px;color:#e8d29b}
-.hdr-t p{font-size:11px;color:#9aa3b8;margin-top:3px;letter-spacing:1px;text-transform:uppercase}
-.hdr-m{text-align:right;font-size:11px;color:#9aa3b8;font-family:'IBM Plex Mono',monospace;line-height:1.6}
+.hdr-t h1{font-family:'Playfair Display',serif;font-size:26px;font-weight:700;letter-spacing:4px;color:#fff}
+.hdr-t p{font-size:11px;color:#a8a8a8;margin-top:3px;letter-spacing:1px;text-transform:uppercase}
+.hdr-m{text-align:right;font-size:11px;color:#a8a8a8;font-family:'IBM Plex Mono',monospace;line-height:1.6}
 .hdr-m b{color:#fff}
-.kpis{display:grid;grid-template-columns:repeat(5,1fr);background:var(--card);border-bottom:2px solid var(--bd)}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);background:var(--card);border-bottom:2px solid var(--ink)}
 .kpi{padding:12px 16px;border-right:1px solid var(--bd)}
 .kpi:last-child{border:none}
 .kl{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--i3);margin-bottom:4px}
-.kv{font-family:'IBM Plex Mono',monospace;font-size:15px;font-weight:700}
-.kv.g{color:var(--G)}.kv.r{color:var(--R)}.kv.w{color:var(--W)}.kv.b{color:var(--B)}.kv.a{color:var(--Au)}
+.kv{font-family:'IBM Plex Mono',monospace;font-size:15px;font-weight:700;color:var(--ink)}
 .kd{font-size:10px;color:var(--i3);margin-top:2px}
 .tabs{display:flex;background:var(--card);border-bottom:2px solid var(--bd);overflow-x:auto}
 .tab{padding:11px 18px;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;cursor:pointer;color:var(--i3);border-bottom:3px solid transparent;white-space:nowrap;transition:.15s}
-.tab:hover{color:var(--i2)}.tab.on{color:var(--ink);border-color:var(--Au)}
+.tab:hover{color:var(--ink)}.tab.on{color:var(--ink);border-color:var(--ink)}
 .pane{display:none;padding:20px 24px;max-width:1000px}
 .pane.on{display:block}
 .g2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
 .box{background:var(--card);border:1px solid var(--bd);border-radius:6px;overflow:hidden;margin-bottom:16px}
 .box0{margin-bottom:0}
-.bh{background:var(--ink);color:#e8d29b;padding:9px 18px;font-size:10px;letter-spacing:2px;text-transform:uppercase;font-weight:700;display:flex;justify-content:space-between;align-items:center}
-.bh em{font-style:normal;font-size:10px;color:#9aa3b8;font-weight:400;letter-spacing:0;text-transform:none}
+.bh{background:#000;color:#fff;padding:9px 18px;font-size:10px;letter-spacing:2px;text-transform:uppercase;font-weight:700;display:flex;justify-content:space-between;align-items:center}
+.bh em{font-style:normal;font-size:10px;color:#a8a8a8;font-weight:400;letter-spacing:0;text-transform:none}
 table{width:100%;border-collapse:collapse}
 th{background:var(--c2);padding:7px 16px;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--i3);border-bottom:1px solid var(--bd);font-weight:600;text-align:right}
 th:first-child{text-align:left}
@@ -49,35 +42,30 @@ td{padding:8px 16px;border-bottom:1px solid var(--bd2);vertical-align:middle}
 tr:last-child td{border-bottom:none}
 .r{text-align:right;font-family:'IBM Plex Mono',monospace;font-size:11px;white-space:nowrap}
 .i1{padding-left:32px;color:var(--i2)}
-.rg td{background:var(--c3)!important;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--i3);padding:6px 16px;border-top:1px solid var(--bd);border-bottom:1px solid var(--bd)}
-.rsub td{font-weight:600;background:#f3eee2!important;border-top:1px solid var(--bd2)}
-.rtot td{font-weight:700;background:#e9e2d0!important;border-top:2px solid var(--bd);font-size:13px}
-.rfin td{font-weight:700;background:var(--ink)!important;color:#fff!important;font-size:13px}
-.pos{color:var(--G)}.neg{color:var(--R)}.warn{color:var(--W)}.bl{color:var(--B)}.au{color:var(--Au)}.mu{color:var(--i3)}
-.chip{display:inline-block;padding:2px 7px;border-radius:8px;font-size:9px;font-weight:700;border:1px solid}
-.cg{background:var(--Gbg);color:var(--G);border-color:var(--Gbd)}
-.cw{background:var(--Wbg);color:var(--W);border-color:var(--Wbd)}
-.cb{background:var(--Bbg);color:var(--B);border-color:var(--Bbd)}
-.ca{background:var(--Aubg);color:var(--Au);border-color:var(--Aubd)}
-.cr2{background:var(--Rbg);color:var(--R);border-color:var(--Rbd)}
-.co{background:var(--Obg);color:var(--O);border-color:var(--Obd)}
-.chk{display:flex;justify-content:space-between;padding:9px 18px;background:var(--Gbg);border-top:1px dashed var(--Gbd);font-size:11px;color:var(--G);font-weight:600}
-.note{padding:9px 16px;font-size:11px;line-height:1.7;border-top:1px solid}
-.nw{background:var(--Wbg);border-color:var(--Wbd);color:var(--W)}
-.na{background:var(--Aubg);border-color:var(--Aubd);color:#7a5e2a}
+.rg td{background:var(--c3)!important;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--i2);padding:6px 16px;border-top:1px solid var(--bd);border-bottom:1px solid var(--bd)}
+.rsub td{font-weight:600;background:#f3f3f3!important;border-top:1px solid var(--bd)}
+.rtot td{font-weight:700;background:#e6e6e6!important;border-top:2px solid var(--ink);font-size:13px}
+.rfin td{font-weight:700;background:#000!important;color:#fff!important;font-size:13px}
+.mu{color:var(--i3)}.b{font-weight:700}
+.chip{display:inline-block;padding:2px 7px;border-radius:8px;font-size:9px;font-weight:700;border:1px solid var(--ink);background:#fff;color:var(--ink)}
+.ck{background:#000;color:#fff;border-color:#000}
+.cd{border-style:dashed;border-color:var(--i3);color:var(--i2)}
+.cs{background:var(--c3);border-color:var(--bd);color:var(--i2)}
+.chk{display:flex;justify-content:space-between;padding:9px 18px;background:#f7f7f7;border-top:1px dashed var(--ink);font-size:11px;color:var(--ink);font-weight:600}
+.note{padding:9px 16px;font-size:11px;line-height:1.7;border-top:1px solid var(--bd);background:#f7f7f7;color:var(--i2)}
 .nota{border:1px solid var(--bd);border-radius:6px;overflow:hidden;margin-bottom:10px}
 .nh{background:var(--c2);padding:9px 16px;font-size:11px;font-weight:700;border-bottom:1px solid var(--bd);display:flex;justify-content:space-between}
-.nn{font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--Au);margin-right:6px}
+.nn{font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--i3);margin-right:6px}
 .nb2{padding:10px 16px;font-size:12px;line-height:1.85;color:var(--i2);background:var(--card)}
 .db-g{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px}
-.db-c{background:var(--card);border:1px solid var(--bd);border-top:3px solid var(--Au);border-radius:6px;padding:13px 16px}
+.db-c{background:var(--card);border:1px solid var(--bd);border-top:3px solid #000;border-radius:6px;padding:13px 16px}
 .db-l{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--i3);margin-bottom:5px}
-.db-v{font-family:'IBM Plex Mono',monospace;font-size:17px;font-weight:700}
+.db-v{font-family:'IBM Plex Mono',monospace;font-size:17px;font-weight:700;color:var(--ink)}
 .db-s{font-size:10px;color:var(--i3);margin-top:3px}
 .prog{background:var(--card);border:1px solid var(--bd);border-radius:6px;padding:14px 18px;margin-bottom:14px}
 .prog-h{display:flex;justify-content:space-between;font-size:11px;color:var(--i2);margin-bottom:8px;font-weight:600}
 .bar{height:12px;background:var(--c3);border-radius:8px;overflow:hidden}
-.bar i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#b08d4a,#e0c37e)}
+.bar i{display:block;height:100%;width:50%;background:#000}
 .prog-f{display:flex;justify-content:space-between;font-size:10px;color:var(--i3);margin-top:6px}
 @media(max-width:700px){.kpis{grid-template-columns:repeat(2,1fr)}.g2,.db-g{grid-template-columns:1fr}.pane{padding:12px}.hdr-t{flex-direction:column;align-items:flex-start;gap:8px}.hdr-m{text-align:left}}
 </style>
@@ -85,158 +73,132 @@ tr:last-child td{border-bottom:none}
 <body>
 <div class="hdr">
   <div class="hdr-t">
-    <div><h1>PENTHOUSE</h1><p>Comercializadora de Puntos · Estados Financieros</p></div>
-    <div class="hdr-m"><b>Corte: 6 Nov 2026</b><br>2 Cocinas · 32 Puntos · COP<br>Próximo cobro: 15 Nov 2026</div>
+    <div><h1>MYLION</h1><p>Reventa de iPhones y Accesorios · Estados Financieros</p></div>
+    <div class="hdr-m"><b>Corte: 21 Dic 2026</b><br>Inicio de operaciones · COP<br>Moneda: pesos colombianos</div>
   </div>
 </div>
 <div class="kpis">
-  <div class="kpi"><div class="kl">Ventas Totales</div><div class="kv g">$1.365.000</div><div class="kd">32 puntos vendidos · cocinas agotadas</div></div>
-  <div class="kpi"><div class="kl">Resultado Neto</div><div class="kv r">−$303.000</div><div class="kd">Puntos −$43.000 · Deuda Nancy −$260.000</div></div>
-  <div class="kpi"><div class="kl">Caja Actual</div><div class="kv b">$377.000</div><div class="kd">Calculada · pendiente verificar</div></div>
-  <div class="kpi"><div class="kl">Por Cobrar</div><div class="kv w">$620.000</div><div class="kd">13 puntos · vence 15 Nov</div></div>
-  <div class="kpi"><div class="kl">Deudas</div><div class="kv r">$100.000</div><div class="kd">Préstamo Eugenia · sin intereses</div></div>
+  <div class="kpi"><div class="kl">Ventas Totales</div><div class="kv">$436.000</div><div class="kd">1 iPhone vendido</div></div>
+  <div class="kpi"><div class="kl">Utilidad Neta</div><div class="kv">$166.000</div><div class="kd">Margen 38,1% · ROI 61,5%</div></div>
+  <div class="kpi"><div class="kl">Caja Actual</div><div class="kv">$436.000</div><div class="kd">Calculada · pendiente verificar</div></div>
+  <div class="kpi"><div class="kl">Inventario</div><div class="kv">50 uds.</div><div class="kd">1 iPhone · 48 accesorios · 1 repuesto</div></div>
+  <div class="kpi"><div class="kl">Deudas</div><div class="kv">$0</div><div class="kd">Sin obligaciones</div></div>
 </div>
 <div class="tabs">
   <div class="tab on" onclick="S('db')">Resumen</div>
-  <div class="tab" onclick="S('ve')">Vendedores</div>
-  <div class="tab" onclick="S('de')">Deudas</div>
+  <div class="tab" onclick="S('inv')">Inventario</div>
+  <div class="tab" onclick="S('ve')">Ventas</div>
   <div class="tab" onclick="S('bg')">Balance General</div>
   <div class="tab" onclick="S('er')">Resultados</div>
-  <div class="tab" onclick="S('inv')">Inventario</div>
   <div class="tab" onclick="S('no')">Notas</div>
 </div>
 
 <!-- RESUMEN -->
 <div class="pane on" id="tab-db">
   <div class="prog">
-    <div class="prog-h"><span>Avance de ventas</span><span>32 de 32 puntos reales · 100% · ciclo completado</span></div>
+    <div class="prog-h"><span>iPhones vendidos</span><span>1 de 2 equipos · 50%</span></div>
     <div class="bar"><i></i></div>
-    <div class="prog-f"><span>32 vendidos</span><span>0 disponibles (el estimado inicial era de 44)</span></div>
+    <div class="prog-f"><span>1 vendido</span><span>1 en stock (precio objetivo $450.000)</span></div>
   </div>
   <div class="db-g">
-    <div class="db-c"><div class="db-l">Puntos Totales</div><div class="db-v au">32</div><div class="db-s">Reales obtenidos (estimado inicial: 44)</div></div>
-    <div class="db-c"><div class="db-l">Puntos Vendidos</div><div class="db-v pos">32</div><div class="db-s">Felipe 21 · Camilo 11</div></div>
-    <div class="db-c"><div class="db-l">Puntos Disponibles</div><div class="db-v bl">0</div><div class="db-s">Cocinas agotadas</div></div>
-    <div class="db-c"><div class="db-l">Costo por Punto</div><div class="db-v">$37.500</div><div class="db-s">$1.200.000 ÷ 32 puntos reales</div></div>
-    <div class="db-c"><div class="db-l">Precio Promedio</div><div class="db-v pos">$42.656</div><div class="db-s">Rango de ventas: $35.000 – $50.000</div></div>
-    <div class="db-c"><div class="db-l">Margen Bruto por Punto</div><div class="db-v au">$5.156</div><div class="db-s">12,1% · tras comisión de $6.500 queda −$1.344</div></div>
-    <div class="db-c"><div class="db-l">Utilidad de los Puntos</div><div class="db-v neg">−$43.000</div><div class="db-s">Tras comisiones · ROI −3,6% sobre $1.200.000</div></div>
-    <div class="db-c"><div class="db-l">Resultado Neto</div><div class="db-v neg">−$303.000</div><div class="db-s">Tras pago deuda Mamá Nancy ($260.000)</div></div>
-    <div class="db-c"><div class="db-l">Deudas</div><div class="db-v neg">$100.000</div><div class="db-s">Eugenia · Mamá Nancy pagada ✓</div></div>
+    <div class="db-c"><div class="db-l">iPhones Vendidos</div><div class="db-v">1</div><div class="db-s">iPhone 11</div></div>
+    <div class="db-c"><div class="db-l">iPhones en Stock</div><div class="db-v">1</div><div class="db-s">iPhone 11 · precio objetivo $450.000</div></div>
+    <div class="db-c"><div class="db-l">Accesorios en Stock</div><div class="db-v">48</div><div class="db-s">13 cargadores/cables · 35 vidrios</div></div>
+    <div class="db-c"><div class="db-l">Costo del iPhone Vendido</div><div class="db-v">$270.000</div><div class="db-s">Costo de adquisición</div></div>
+    <div class="db-c"><div class="db-l">Precio de Venta</div><div class="db-v">$436.000</div><div class="db-s">Cobrado</div></div>
+    <div class="db-c"><div class="db-l">Utilidad por Equipo</div><div class="db-v">$166.000</div><div class="db-s">38,1% sobre el precio de venta</div></div>
+    <div class="db-c"><div class="db-l">ROI sobre el Costo</div><div class="db-v">61,5%</div><div class="db-s">$166.000 ÷ $270.000</div></div>
+    <div class="db-c"><div class="db-l">Pasivos</div><div class="db-v">$0</div><div class="db-s">Sin deudas ni cuentas por pagar</div></div>
+    <div class="db-c"><div class="db-l">Patrimonio</div><div class="db-v">$436.000</div><div class="db-s">Capital $270.000 + Utilidad $166.000</div></div>
   </div>
   <div class="box">
-    <div class="bh">Cierre Proyectado de Caja <em>Si se cobra todo lo pendiente</em></div>
+    <div class="bh">Pendiente de Valorar <em>Inventario sin costo registrado</em></div>
     <table>
-      <thead><tr><th style="text-align:left">Concepto</th><th>Fecha</th><th>Valor</th></tr></thead>
+      <thead><tr><th style="text-align:left">Concepto</th><th>Unidades</th><th>Costo registrado</th><th>Valor de venta estimado</th></tr></thead>
       <tbody>
-      <tr><td>Caja actual</td><td class="r">06/11</td><td class="r bl">$377.000</td></tr>
-      <tr><td class="i1">+ Cobro Felipe Vargas (10 puntos)</td><td class="r">15/11</td><td class="r pos">+$470.000</td></tr>
-      <tr><td class="i1">+ Cobro Camilo Cuellar (3 puntos, incl. $50.000 vencidos)</td><td class="r">15/11</td><td class="r pos">+$150.000</td></tr>
-      <tr class="rsub"><td colspan="2"><strong>Caja total si se cobra todo</strong></td><td class="r"><strong>$997.000</strong></td></tr>
-      <tr><td class="i1">− Pago préstamo Eugenia</td><td class="r">por definir</td><td class="r neg">−$100.000</td></tr>
-      <tr class="rtot"><td colspan="2"><strong>CAJA FINAL DEL CICLO</strong></td><td class="r"><strong>$897.000</strong></td></tr>
-      <tr><td>Capital aportado por los socios</td><td class="r"></td><td class="r">$1.200.000</td></tr>
-      <tr class="rsub"><td colspan="2"><strong>Diferencia frente al capital (resultado neto)</strong></td><td class="r neg"><strong>−$303.000</strong></td></tr>
-      <tr><td>Recuperación del capital</td><td class="r"></td><td class="r au">74,8%</td></tr>
+      <tr><td>iPhone 11 en stock</td><td class="r">1</td><td class="r mu">por definir</td><td class="r">$450.000</td></tr>
+      <tr><td>Cargadores, marranitos y cables</td><td class="r">13</td><td class="r mu">por definir</td><td class="r mu">por definir</td></tr>
+      <tr><td>Vidrios templados</td><td class="r">35</td><td class="r mu">por definir</td><td class="r mu">por definir</td></tr>
+      <tr><td>Repuesto: puerto de carga iPhone 11</td><td class="r">1</td><td class="r mu">por definir</td><td class="r mu">no aplica</td></tr>
+      <tr class="rtot"><td><strong>TOTAL</strong></td><td class="r"><strong>50</strong></td><td class="r"><strong>$0</strong></td><td class="r"><strong>$450.000+</strong></td></tr>
       </tbody>
     </table>
-    <div class="note na">Como ya no quedan puntos por vender, el resultado neto solo cambiaría por cobros que no lleguen o por gastos nuevos. De los −$303.000, $260.000 corresponden a la deuda de Mamá Nancy (ajena a las cocinas) y −$43.000 a la operación de los puntos: ventas $1.365.000 − costo $1.200.000 − comisiones $208.000.</div>
+    <div class="note">Para valorar el inventario faltan los costos de compra de cada ítem. Al registrarlos, el balance y la utilidad potencial se actualizan automáticamente en la próxima versión.</div>
   </div>
 </div>
 
-<!-- VENDEDORES -->
+<!-- INVENTARIO -->
+<div class="pane" id="tab-inv">
+  <div class="box">
+    <div class="bh">Equipos — iPhones <em>2 registrados</em></div>
+    <table>
+      <thead><tr><th style="text-align:left">Equipo</th><th>Estado</th><th>Costo</th><th>Precio</th><th>Utilidad</th><th>Margen</th></tr></thead>
+      <tbody>
+      <tr><td>iPhone 11 (#1)</td><td class="r"><span class="chip ck">VENDIDO ✓</span></td><td class="r">$270.000</td><td class="r">$436.000</td><td class="r">$166.000</td><td class="r">38,1%</td></tr>
+      <tr><td>iPhone 11 (#2)</td><td class="r"><span class="chip">EN STOCK</span></td><td class="r mu">por definir</td><td class="r">$450.000 <span class="mu">(objetivo)</span></td><td class="r mu">—</td><td class="r mu">—</td></tr>
+      </tbody>
+    </table>
+    <div class="note">El iPhone 11 en stock se piensa vender en $450.000. Cuando se registre su costo de compra, se calcula la utilidad esperada.</div>
+  </div>
+  <div class="box">
+    <div class="bh">Accesorios <em>48 unidades</em></div>
+    <table>
+      <thead><tr><th style="text-align:left">Categoría</th><th style="text-align:left">Producto</th><th>Cantidad</th><th>Costo unit.</th><th>Valor al costo</th></tr></thead>
+      <tbody>
+      <tr class="rg"><td colspan="5">Cargadores y cables</td></tr>
+      <tr><td>Cargador</td><td>Cargador Apple Lightning genérico (completo)</td><td class="r">8</td><td class="r mu">por definir</td><td class="r">$0</td></tr>
+      <tr><td>Cargador</td><td>Marranito (cabeza del cargador, suelto)</td><td class="r">2</td><td class="r mu">por definir</td><td class="r">$0</td></tr>
+      <tr><td>Cable</td><td>Cable tipo Lightning</td><td class="r">2</td><td class="r mu">por definir</td><td class="r">$0</td></tr>
+      <tr><td>Cable</td><td>Cable tipo C</td><td class="r">1</td><td class="r mu">por definir</td><td class="r">$0</td></tr>
+      <tr class="rsub"><td colspan="2"><strong>Subtotal cargadores y cables</strong></td><td class="r"><strong>13</strong></td><td></td><td class="r"><strong>$0</strong></td></tr>
+      <tr class="rg"><td colspan="5">Vidrios templados</td></tr>
+      <tr><td>Vidrio</td><td>iPhone 13</td><td class="r">9</td><td class="r mu">por definir</td><td class="r">$0</td></tr>
+      <tr><td>Vidrio</td><td>iPhone 12 <span class="mu">(también sirve al 12 Pro)</span></td><td class="r">15</td><td class="r mu">por definir</td><td class="r">$0</td></tr>
+      <tr><td>Vidrio</td><td>iPhone 11 <span class="mu">(también sirve al XR)</span></td><td class="r">11</td><td class="r mu">por definir</td><td class="r">$0</td></tr>
+      <tr class="rsub"><td colspan="2"><strong>Subtotal vidrios templados</strong></td><td class="r"><strong>35</strong></td><td></td><td class="r"><strong>$0</strong></td></tr>
+      <tr class="rtot"><td colspan="2"><strong>TOTAL ACCESORIOS</strong></td><td class="r"><strong>48</strong></td><td></td><td class="r"><strong>$0</strong></td></tr>
+      </tbody>
+    </table>
+    <div class="note">Cobertura de vidrios por modelo: iPhone 13 → 9 · iPhone 12 y 12 Pro → 15 · iPhone 11 y XR → 11. Los cargadores completos y los marranitos sueltos se llevan por separado porque se venden de forma distinta.</div>
+  </div>
+  <div class="box">
+    <div class="bh">Repuestos <em>No son inventario de venta</em></div>
+    <table>
+      <thead><tr><th style="text-align:left">Repuesto</th><th>Cantidad</th><th>Costo</th><th>Uso</th></tr></thead>
+      <tbody>
+      <tr><td>Puerto de carga iPhone 11</td><td class="r">1</td><td class="r mu">por definir</td><td class="r"><span class="chip cd">Solo si hay venta o equipo que lo requiera</span></td></tr>
+      </tbody>
+    </table>
+    <div class="note">Se inventarió aparte porque es un activo con costo, pero no se vende por sí solo. Si se usa en una reparación, su costo se carga a ese equipo; si se pierde o no se usa, se revisa su valor.</div>
+  </div>
+</div>
+
+<!-- VENTAS -->
 <div class="pane" id="tab-ve">
   <div class="box">
-    <div class="bh">Ventas por Vendedor <em>Corte 6 Nov 2026</em></div>
+    <div class="bh">Ventas Realizadas <em>Corte 21 Dic 2026</em></div>
     <table>
-      <thead><tr><th style="text-align:left">Vendedor</th><th>Vendidos</th><th>Pagados</th><th>Pendientes</th><th>Precio prom.</th><th>Total vendido</th><th>Cobrado</th><th>Por cobrar</th></tr></thead>
+      <thead><tr><th style="text-align:left">Fecha</th><th style="text-align:left">Producto</th><th>Costo</th><th>Precio</th><th>Utilidad</th><th>Margen</th><th>Estado</th></tr></thead>
       <tbody>
-      <tr><td>Felipe Vargas</td><td class="r">21</td><td class="r pos">11</td><td class="r warn">10</td><td class="r">$43.810</td><td class="r">$920.000</td><td class="r pos">$450.000</td><td class="r warn">$470.000</td></tr>
-      <tr><td>Camilo Cuellar</td><td class="r">11</td><td class="r pos">8</td><td class="r warn">3</td><td class="r">$40.455</td><td class="r">$445.000</td><td class="r pos">$295.000</td><td class="r warn">$150.000</td></tr>
-      <tr class="rtot"><td><strong>TOTAL</strong></td><td class="r"><strong>32</strong></td><td class="r pos"><strong>19</strong></td><td class="r warn"><strong>13</strong></td><td class="r"><strong>$42.656</strong></td><td class="r"><strong>$1.365.000</strong></td><td class="r pos"><strong>$745.000</strong></td><td class="r warn"><strong>$620.000</strong></td></tr>
+      <tr><td>Dic 2026</td><td>iPhone 11</td><td class="r">$270.000</td><td class="r">$436.000</td><td class="r">$166.000</td><td class="r">38,1%</td><td class="r"><span class="chip ck">COBRADO ✓</span></td></tr>
+      <tr class="rtot"><td colspan="2"><strong>TOTAL</strong></td><td class="r"><strong>$270.000</strong></td><td class="r"><strong>$436.000</strong></td><td class="r"><strong>$166.000</strong></td><td class="r"><strong>38,1%</strong></td><td></td></tr>
       </tbody>
     </table>
+    <div class="note">Aún no se han vendido accesorios. Cuando se registren sus precios y ventas aparecerán en esta tabla.</div>
   </div>
   <div class="box">
-    <div class="bh">Comisiones Pagadas a Vendedores <em>$6.500 por punto vendido</em></div>
-    <table>
-      <thead><tr><th style="text-align:left">Vendedor</th><th>Puntos vendidos</th><th>Comisión por punto</th><th>Total comisión</th><th>Estado</th></tr></thead>
-      <tbody>
-      <tr><td>Felipe Vargas</td><td class="r">21</td><td class="r">$6.500</td><td class="r neg">$136.500</td><td class="r"><span class="chip cg">PAGADA ✓ 03/11</span></td></tr>
-      <tr><td>Camilo Cuellar</td><td class="r">11</td><td class="r">$6.500</td><td class="r neg">$71.500</td><td class="r"><span class="chip cg">PAGADA ✓</span> <span class="mu" style="font-size:10px">$58.500 el 03/11 + $13.000 el 06/11</span></td></tr>
-      <tr class="rtot"><td><strong>TOTAL</strong></td><td class="r"><strong>32</strong></td><td class="r"><strong>$6.500</strong></td><td class="r neg"><strong>$208.000</strong></td><td></td></tr>
-      </tbody>
-    </table>
-    <div class="note na">💸 Las comisiones se pagaron sobre todos los puntos vendidos (32), incluidos los que aún están por cobrar. No hubo gastos de domicilio ni envíos.</div>
-  </div>
-  <div class="box">
-    <div class="bh">Detalle de Movimientos</div>
-    <table>
-      <thead><tr><th style="text-align:left">Vendedor</th><th style="text-align:left">Concepto</th><th>Puntos</th><th>Valor</th><th>Estado</th></tr></thead>
-      <tbody>
-      <tr><td>Felipe Vargas</td><td>4 puntos × $35.000</td><td class="r">4</td><td class="r pos">$140.000</td><td class="r"><span class="chip cg">COBRADO ✓</span></td></tr>
-      <tr><td>Felipe Vargas</td><td>2 × $40.000 + 2 × $50.000 (deuda anterior)</td><td class="r">4</td><td class="r pos">$180.000</td><td class="r"><span class="chip cg">COBRADO ✓</span></td></tr>
-      <tr><td>Felipe Vargas</td><td>2 × $40.000 + 1 × $50.000 (venta nueva)</td><td class="r">3</td><td class="r pos">$130.000</td><td class="r"><span class="chip cg">COBRADO ✓</span></td></tr>
-      <tr><td>Felipe Vargas</td><td>3 puntos × $40.000</td><td class="r">3</td><td class="r warn">$120.000</td><td class="r"><span class="chip cw">Vence 15/11</span></td></tr>
-      <tr><td>Felipe Vargas</td><td>7 puntos × $50.000</td><td class="r">7</td><td class="r warn">$350.000</td><td class="r"><span class="chip cw">Vence 15/11</span></td></tr>
-      <tr><td>Camilo Cuellar</td><td>2 puntos × $35.000</td><td class="r">2</td><td class="r pos">$70.000</td><td class="r"><span class="chip cg">COBRADO ✓</span></td></tr>
-      <tr><td>Camilo Cuellar</td><td>1 punto × $50.000 (pago de la deuda anterior)</td><td class="r">1</td><td class="r pos">$50.000</td><td class="r"><span class="chip cg">COBRADO ✓</span></td></tr>
-      <tr><td>Camilo Cuellar</td><td>3 puntos × $35.000 (venta del 02/11)</td><td class="r">3</td><td class="r pos">$105.000</td><td class="r"><span class="chip cg">COBRADO ✓</span></td></tr>
-      <tr><td>Camilo Cuellar</td><td>2 puntos × $35.000 (venta del 06/11 · últimos de la cocina)</td><td class="r">2</td><td class="r pos">$70.000</td><td class="r"><span class="chip cg">COBRADO ✓ 06/11</span></td></tr>
-      <tr><td>Camilo Cuellar</td><td>1 punto × $50.000 (deuda anterior, sin pagar)</td><td class="r">1</td><td class="r warn">$50.000</td><td class="r"><span class="chip cr2">Venció 31/10</span> <span class="chip cw">Est. 15/11</span></td></tr>
-      <tr><td>Camilo Cuellar</td><td>2 puntos × $50.000 (venta nueva)</td><td class="r">2</td><td class="r warn">$100.000</td><td class="r"><span class="chip cw">Vence 15/11</span></td></tr>
-      </tbody>
-    </table>
-    <div class="note nw">⚠ El 15 de noviembre se espera cobrar $620.000 en total (13 puntos): Felipe $470.000 y Camilo $150.000. De los $150.000 de Camilo, $50.000 corresponden a la deuda anterior que venció el 31/10.</div>
-  </div>
-  <div class="box">
-    <div class="bh">Movimientos de Caja desde el Corte Anterior <em>24 Oct → 6 Nov 2026</em></div>
-    <table>
-      <thead><tr><th style="text-align:left">Fecha</th><th style="text-align:left">Tercero</th><th style="text-align:left">Concepto</th><th>Valor</th></tr></thead>
-      <tbody>
-      <tr><td>30/10</td><td>Felipe Vargas</td><td>Pago recibido</td><td class="r pos">$150.000</td></tr>
-      <tr><td>31/10</td><td>Felipe Vargas</td><td>Pago recibido ($180.000 deuda anterior + $130.000 venta nueva, en total $310.000 con el del 30/10)</td><td class="r pos">$160.000</td></tr>
-      <tr><td>31/10</td><td>Camilo Cuellar</td><td>Pago único sobre los $100.000 que vencían el 31/10</td><td class="r pos">$50.000</td></tr>
-      <tr><td>02/11</td><td>Camilo Cuellar</td><td>Venta de 3 puntos pagada</td><td class="r pos">$105.000</td></tr>
-      <tr><td>06/11</td><td>Camilo Cuellar</td><td>Venta de los 2 últimos puntos pagada</td><td class="r pos">$70.000</td></tr>
-      <tr class="rsub"><td colspan="3"><strong>Total recibido</strong></td><td class="r pos"><strong>$535.000</strong></td></tr>
-      <tr><td>03/11</td><td>Felipe Vargas</td><td>Pago de comisión (21 puntos × $6.500)</td><td class="r neg">($136.500)</td></tr>
-      <tr><td>03/11</td><td>Camilo Cuellar</td><td>Pago de comisión (9 puntos × $6.500)</td><td class="r neg">($58.500)</td></tr>
-      <tr><td>06/11</td><td>Camilo Cuellar</td><td>Pago de comisión (2 últimos puntos × $6.500)</td><td class="r neg">($13.000)</td></tr>
-      <tr class="rsub"><td colspan="3"><strong>Total pagado en comisiones</strong></td><td class="r neg"><strong>($208.000)</strong></td></tr>
-      <tr class="rtot"><td colspan="3"><strong>EFECTO NETO EN CAJA</strong></td><td class="r pos"><strong>+$327.000</strong></td></tr>
-      </tbody>
-    </table>
-  </div>
-</div>
-
-<!-- DEUDAS -->
-<div class="pane" id="tab-de">
-  <div class="box">
-    <div class="bh">Deudas y Préstamos <em>Corte 6 Nov 2026</em></div>
-    <table>
-      <thead><tr><th style="text-align:left">Acreedor</th><th style="text-align:left">Concepto</th><th>Valor</th><th>Pagado</th><th>Saldo</th><th>Estado</th></tr></thead>
-      <tbody>
-      <tr><td>Mamá Nancy</td><td>Deuda (ajena a las cocinas)</td><td class="r">$260.000</td><td class="r pos">$260.000</td><td class="r mu">$0</td><td class="r"><span class="chip cg">PAGADA ✓</span></td></tr>
-      <tr><td>Eugenia</td><td>Préstamo sin intereses</td><td class="r">$100.000</td><td class="r mu">$0</td><td class="r neg">$100.000</td><td class="r"><span class="chip cw">VIGENTE</span></td></tr>
-      <tr class="rtot"><td colspan="2"><strong>TOTAL DEUDAS</strong></td><td class="r"><strong>$360.000</strong></td><td class="r pos"><strong>$260.000</strong></td><td class="r neg"><strong>$100.000</strong></td><td></td></tr>
-      </tbody>
-    </table>
-    <div class="note nw">⚠ El préstamo de Eugenia no tiene intereses ni fecha de pago definida. Con la caja actual ($377.000) alcanza para pagarlo.</div>
-  </div>
-  <div class="box">
-    <div class="bh">Pago a Mamá Nancy — Origen de los Fondos</div>
+    <div class="bh">Movimientos de Caja <em>Desde el inicio · saldo inicial $0</em></div>
     <table>
       <thead><tr><th style="text-align:left">Concepto</th><th>Valor</th></tr></thead>
       <tbody>
-      <tr><td>Entregado de la caja de la empresa</td><td class="r">$165.000</td></tr>
-      <tr><td>Completado con préstamo de Eugenia</td><td class="r">$95.000</td></tr>
-      <tr class="rtot"><td><strong>TOTAL PAGADO A MAMÁ NANCY</strong></td><td class="r"><strong>$260.000</strong></td></tr>
-      <tr><td>Préstamo recibido de Eugenia</td><td class="r">$100.000</td></tr>
-      <tr><td>Sobrante del préstamo que quedó en caja</td><td class="r pos">$5.000</td></tr>
+      <tr><td>Saldo inicial</td><td class="r">$0</td></tr>
+      <tr><td class="i1">+ Aporte de capital (supuesto, para comprar el iPhone vendido)</td><td class="r">+$270.000</td></tr>
+      <tr><td class="i1">− Compra iPhone 11 (el que se vendió)</td><td class="r">($270.000)</td></tr>
+      <tr><td class="i1">+ Cobro venta iPhone 11</td><td class="r">+$436.000</td></tr>
+      <tr class="rfin"><td><strong>SALDO DE CAJA (calculado)</strong></td><td class="r"><strong>$436.000</strong></td></tr>
       </tbody>
     </table>
-    <div class="note na">📌 Efecto neto en caja: −$165.000 + $100.000 − $95.000 = −$160.000. La caja pasó de $210.000 a $50.000 (al 24 Oct).</div>
+    <div class="note">Los demás ítems del inventario (iPhone 11 en stock, accesorios y repuesto) no tienen movimiento de caja registrado porque aún no se conoce su costo ni cómo se pagaron.</div>
   </div>
 </div>
 
@@ -244,35 +206,33 @@ tr:last-child td{border-bottom:none}
 <div class="pane" id="tab-bg">
   <div class="g2">
     <div class="box box0">
-      <div class="bh">ACTIVOS <em>Al 6 Nov 2026</em></div>
+      <div class="bh">ACTIVOS <em>Al 21 Dic 2026</em></div>
       <table><tbody>
         <tr class="rg"><td colspan="2">Activo Corriente</td></tr>
-        <tr><td class="i1">Caja y Equivalentes <span class="chip ca">Nota 3</span></td><td class="r bl">$377.000</td></tr>
-        <tr><td class="i1">CXC — Felipe Vargas <span class="chip cw">15/11</span></td><td class="r warn">$470.000</td></tr>
-        <tr><td class="i1">CXC — Camilo Cuellar <span class="chip cw">15/11</span> <span class="chip cr2">incl. $50.000 vencidos</span></td><td class="r warn">$150.000</td></tr>
-        <tr class="rsub"><td><strong>Total Activo Corriente</strong></td><td class="r"><strong>$997.000</strong></td></tr>
-        <tr class="rg"><td colspan="2">Inventarios <span style="letter-spacing:0;text-transform:none;color:var(--i3)">Nota 5</span></td></tr>
-        <tr><td class="i1">Puntos disponibles — cocinas agotadas</td><td class="r mu">$0</td></tr>
+        <tr><td class="i1">Caja y Equivalentes <span class="chip cs">Nota 3</span></td><td class="r">$436.000</td></tr>
+        <tr class="rsub"><td><strong>Total Activo Corriente</strong></td><td class="r"><strong>$436.000</strong></td></tr>
+        <tr class="rg"><td colspan="2">Inventarios <span style="letter-spacing:0;text-transform:none;color:var(--i3)">Nota 4</span></td></tr>
+        <tr><td class="i1">iPhone 11 en stock — 1 ud. <span class="chip cd">costo por definir</span></td><td class="r">$0</td></tr>
+        <tr><td class="i1">Cargadores, marranitos y cables — 13 uds. <span class="chip cd">costo por definir</span></td><td class="r">$0</td></tr>
+        <tr><td class="i1">Vidrios templados — 35 uds. <span class="chip cd">costo por definir</span></td><td class="r">$0</td></tr>
+        <tr><td class="i1">Repuestos — puerto de carga iPhone 11 — 1 ud. <span class="chip cd">costo por definir</span></td><td class="r">$0</td></tr>
         <tr class="rsub"><td><strong>Total Inventarios</strong></td><td class="r"><strong>$0</strong></td></tr>
-        <tr class="rfin"><td><strong>TOTAL ACTIVOS</strong></td><td class="r" style="color:#e8d29b"><strong>$997.000</strong></td></tr>
+        <tr class="rfin"><td><strong>TOTAL ACTIVOS</strong></td><td class="r"><strong>$436.000</strong></td></tr>
       </tbody></table>
     </div>
     <div class="box box0">
       <div class="bh">PASIVOS Y PATRIMONIO</div>
       <table><tbody>
-        <tr class="rg"><td colspan="2">Pasivo Corriente</td></tr>
-        <tr><td class="i1"><span class="mu" style="text-decoration:line-through">Deuda Mamá Nancy $260.000</span> <span class="chip cg">✓ Pagada</span></td><td class="r mu">—</td></tr>
-        <tr><td class="i1">Préstamo Eugenia — sin intereses <span class="chip cw">Nota 6</span></td><td class="r neg"><strong>$100.000</strong></td></tr>
-        <tr class="rsub"><td><strong>Total Pasivos</strong></td><td class="r neg"><strong>$100.000</strong></td></tr>
-        <tr class="rg"><td colspan="2">Patrimonio <span style="letter-spacing:0;text-transform:none;color:var(--i3)">Nota 7</span></td></tr>
-        <tr><td class="i1">Capital aportado por socios — 2 cocinas</td><td class="r">$1.200.000</td></tr>
-        <tr><td class="i1">Utilidad de los puntos (tras comisiones)</td><td class="r neg">($43.000)</td></tr>
-        <tr><td class="i1">Pago deuda Mamá Nancy (no operacional)</td><td class="r neg">($260.000)</td></tr>
-        <tr class="rsub"><td class="i1"><strong>Resultado Acumulado</strong></td><td class="r neg"><strong>($303.000)</strong></td></tr>
-        <tr class="rsub"><td><strong>Total Patrimonio</strong></td><td class="r"><strong>$897.000</strong></td></tr>
-        <tr class="rfin"><td><strong>TOTAL PAS. + PATRIMONIO</strong></td><td class="r" style="color:#e8d29b"><strong>$997.000</strong></td></tr>
+        <tr class="rg"><td colspan="2">Pasivos</td></tr>
+        <tr><td class="i1">Sin obligaciones financieras ni cuentas por pagar</td><td class="r mu">$0</td></tr>
+        <tr class="rsub"><td><strong>Total Pasivos</strong></td><td class="r"><strong>$0</strong></td></tr>
+        <tr class="rg"><td colspan="2">Patrimonio <span style="letter-spacing:0;text-transform:none;color:var(--i3)">Nota 6</span></td></tr>
+        <tr><td class="i1">Capital aportado (supuesto)</td><td class="r">$270.000</td></tr>
+        <tr><td class="i1">Utilidad Acumulada</td><td class="r"><strong>$166.000</strong></td></tr>
+        <tr class="rsub"><td><strong>Total Patrimonio</strong></td><td class="r"><strong>$436.000</strong></td></tr>
+        <tr class="rfin"><td><strong>TOTAL PAS. + PATRIMONIO</strong></td><td class="r"><strong>$436.000</strong></td></tr>
       </tbody></table>
-      <div class="chk"><span>$997.000 = $100.000 + $897.000</span><span>✓ CUADRA</span></div>
+      <div class="chk"><span>$436.000 = $0 + $436.000</span><span>✓ CUADRA</span></div>
     </div>
   </div>
 </div>
@@ -280,77 +240,37 @@ tr:last-child td{border-bottom:none}
 <!-- RESULTADOS -->
 <div class="pane" id="tab-er">
   <div class="box">
-    <div class="bh">Estado de Resultados <em>Corte 6 Nov 2026</em></div>
+    <div class="bh">Estado de Resultados <em>Inicio de operaciones – 21 Dic 2026</em></div>
     <table><tbody>
-      <tr class="rg"><td colspan="3">Ingresos por Venta de Puntos</td></tr>
-      <tr><td class="i1">Felipe Vargas — 21 puntos (4×$35.000 + 7×$40.000 + 10×$50.000)</td><td><span class="chip cw">10 por cobrar</span></td><td class="r pos">$920.000</td></tr>
-      <tr><td class="i1">Camilo Cuellar — 11 puntos (7×$35.000 + 4×$50.000)</td><td><span class="chip cw">3 por cobrar</span></td><td class="r pos">$445.000</td></tr>
-      <tr class="rsub"><td colspan="2"><strong>Total Ventas</strong></td><td class="r pos"><strong>$1.365.000</strong></td></tr>
+      <tr class="rg"><td colspan="3">Ingresos por Ventas</td></tr>
+      <tr><td class="i1">Venta iPhone 11</td><td><span class="chip ck">cobrado ✓</span></td><td class="r">$436.000</td></tr>
+      <tr class="rsub"><td colspan="2"><strong>Total Ventas</strong></td><td class="r"><strong>$436.000</strong></td></tr>
       <tr class="rg"><td colspan="3">Costo de Ventas</td></tr>
-      <tr><td class="i1">32 puntos × $37.500 (inversión $1.200.000 ÷ 32 puntos reales)</td><td></td><td class="r neg">($1.200.000)</td></tr>
-      <tr class="rsub"><td colspan="2"><strong>Total Costo de Ventas</strong></td><td class="r neg"><strong>($1.200.000)</strong></td></tr>
-      <tr class="rtot"><td colspan="2"><strong>UTILIDAD BRUTA</strong> <span style="font-size:10px;font-weight:400;color:var(--i3)">Margen 12,1%</span></td><td class="r pos"><strong>$165.000</strong></td></tr>
+      <tr><td class="i1">Costo iPhone 11 vendido</td><td></td><td class="r">($270.000)</td></tr>
+      <tr class="rsub"><td colspan="2"><strong>Total Costo de Ventas</strong></td><td class="r"><strong>($270.000)</strong></td></tr>
+      <tr class="rtot"><td colspan="2"><strong>UTILIDAD BRUTA</strong> <span style="font-size:10px;font-weight:400;color:var(--i3)">Margen 38,1%</span></td><td class="r"><strong>$166.000</strong></td></tr>
       <tr class="rg"><td colspan="3">Gastos Operacionales</td></tr>
-      <tr><td class="i1">Comisión Felipe Vargas (21 × $6.500) <span class="chip cg">Pagada</span></td><td></td><td class="r neg">($136.500)</td></tr>
-      <tr><td class="i1">Comisión Camilo Cuellar (11 × $6.500) <span class="chip cg">Pagada</span></td><td></td><td class="r neg">($71.500)</td></tr>
-      <tr><td class="i1">Domicilios y envíos <span class="chip cg">Sin costos</span></td><td></td><td class="r mu">$0</td></tr>
-      <tr class="rsub"><td colspan="2"><strong>Total Gastos Operacionales</strong></td><td class="r neg"><strong>($208.000)</strong></td></tr>
-      <tr class="rtot"><td colspan="2"><strong>UTILIDAD OPERACIONAL DE LOS PUNTOS</strong></td><td class="r neg"><strong>($43.000)</strong></td></tr>
-      <tr class="rg"><td colspan="3">Otros Gastos No Operacionales</td></tr>
-      <tr><td class="i1">Pago deuda Mamá Nancy (deuda ajena a las cocinas) <span class="chip co">Nota 6</span></td><td></td><td class="r neg">($260.000)</td></tr>
-      <tr class="rg"><td colspan="3">Gastos Financieros</td></tr>
-      <tr><td class="i1">Intereses préstamo Eugenia <span class="chip cg">Sin intereses</span></td><td></td><td class="r mu">$0</td></tr>
-      <tr class="rfin"><td colspan="2"><strong>RESULTADO NETO ACUMULADO</strong></td><td class="r" style="color:#f4a6ad"><strong>($303.000)</strong></td></tr>
+      <tr><td class="i1">Comisiones, envíos y otros gastos <span class="chip cd">sin registrar</span></td><td></td><td class="r mu">$0</td></tr>
+      <tr class="rsub"><td colspan="2"><strong>Total Gastos Operacionales</strong></td><td class="r"><strong>$0</strong></td></tr>
+      <tr class="rfin"><td colspan="2"><strong>UTILIDAD NETA ACUMULADA</strong></td><td class="r"><strong>$166.000</strong></td></tr>
     </tbody></table>
-    <div class="note na">📉 Las cocinas se agotaron con 32 puntos reales (el estimado inicial era de 44), por lo que el costo por punto subió de $27.273 a $37.500. Con un precio promedio de venta de $42.656, el margen bruto es de solo $5.156 por punto (12,1%) y no alcanza a cubrir la comisión de $6.500. La operación de los puntos cierra en −$43.000 y, con el pago de la deuda de Mamá Nancy ($260.000, ajena a las cocinas), el resultado neto es de −$303.000.</div>
-  </div>
-</div>
-
-<!-- INVENTARIO -->
-<div class="pane" id="tab-inv">
-  <div class="box">
-    <div class="bh">Inversión en Cocinas</div>
-    <table>
-      <thead><tr><th style="text-align:left">Cocina</th><th>Costo</th><th>Puntos estimados</th><th>Puntos reales</th></tr></thead>
-      <tbody>
-      <tr><td>Cocina 1</td><td class="r">$600.000</td><td class="r">22</td><td class="r mu">—</td></tr>
-      <tr><td>Cocina 2</td><td class="r">$600.000</td><td class="r">22</td><td class="r mu">—</td></tr>
-      <tr class="rtot"><td><strong>TOTAL</strong></td><td class="r"><strong>$1.200.000</strong></td><td class="r"><strong>44</strong></td><td class="r"><strong>32</strong></td></tr>
-      </tbody>
-    </table>
-    <div class="note nw">⚠ Los 44 puntos eran un estimado. Como no se pesó cada cocina, solo se sabe el total real al agotarse: 32 puntos, a un costo de $37.500 por punto ($1.200.000 ÷ 32). Ver Nota 10 sobre el control por gramos.</div>
-  </div>
-  <div class="box">
-    <div class="bh">Kardex de Puntos</div>
-    <table>
-      <thead><tr><th style="text-align:left">Concepto</th><th>Puntos</th><th>Costo unitario</th><th>Valor al costo</th></tr></thead>
-      <tbody>
-      <tr><td>Puntos obtenidos (reales)</td><td class="r">32</td><td class="r">$37.500</td><td class="r">$1.200.000</td></tr>
-      <tr><td>Puntos vendidos — Felipe Vargas</td><td class="r neg">(21)</td><td class="r">$37.500</td><td class="r neg">($787.500)</td></tr>
-      <tr><td>Puntos vendidos — Camilo Cuellar</td><td class="r neg">(11)</td><td class="r">$37.500</td><td class="r neg">($412.500)</td></tr>
-      <tr class="rtot"><td><strong>PUNTOS DISPONIBLES</strong></td><td class="r"><strong>0</strong></td><td class="r"><strong>—</strong></td><td class="r au"><strong>$0</strong></td></tr>
-      </tbody>
-    </table>
-    <div class="note na">📦 Cocinas agotadas. No queda inventario.</div>
+    <div class="note">ROI de 61,5% sobre el costo del equipo vendido ($166.000 ÷ $270.000). La utilidad aún no incluye costos de accesorios, repuestos ni gastos de operación, porque no se han registrado.</div>
   </div>
 </div>
 
 <!-- NOTAS -->
 <div class="pane" id="tab-no">
-  <div class="nota"><div class="nh"><span><span class="nn">NOTA 1</span>Información General</span></div><div class="nb2">Penthouse es una comercializadora de puntos, producto que se genera a partir de cocinas. Se invirtió en 2 cocinas de $600.000 cada una (total $1.200.000 COP). Se estimaban 44 puntos (22 por cocina), pero al agotarse las cocinas el total real fue de 32 puntos. La inversión corresponde al capital aportado por los socios. La venta se realiza a través de vendedores (Felipe Vargas y Camilo Cuellar), a quienes se les paga una comisión de $6.500 por punto vendido. Fecha de corte: 6 de noviembre de 2026.</div></div>
-  <div class="nota"><div class="nh"><span><span class="nn">NOTA 2</span>Políticas Contables</span></div><div class="nb2"><strong>Base:</strong> NIIF para Pymes. <strong>Moneda:</strong> COP. <strong>Inventarios:</strong> costo promedio por punto = $1.200.000 ÷ 32 puntos reales = $37.500. <strong>Ingresos:</strong> reconocidos al momento de la venta del punto, aunque el cobro sea posterior. <strong>Precio de venta:</strong> varía por punto entre $35.000 y $50.000; se registra el precio pactado de cada venta. <strong>Comisiones:</strong> se reconocen como gasto operacional al pagarse, a razón de $6.500 por punto vendido. <strong>Deudas ajenas a la operación:</strong> el pago de obligaciones contraídas para fines distintos a las cocinas se reconoce como gasto no operacional y no forma parte del capital de los socios.</div></div>
-  <div class="nota"><div class="nh"><span><span class="nn">NOTA 3</span>Caja y Equivalentes</span><span class="bl">$377.000</span></div><div class="nb2">Saldo calculado al 6 de noviembre de 2026: saldo del corte anterior $50.000, más cobros de Felipe Vargas por $310.000 ($150.000 el 30/10 y $160.000 el 31/10) y de Camilo Cuellar por $225.000 ($50.000 por la deuda vencida, $105.000 por la venta del 02/11 y $70.000 por los últimos 2 puntos el 06/11), menos comisiones pagadas por $208.000 (Felipe $136.500 y Camilo $71.500) = <strong>$377.000</strong>. Incluye $5.000 sobrantes del préstamo de Eugenia. Aún no se ha pagado a Eugenia. Saldo pendiente de verificar.</div></div>
-  <div class="nota"><div class="nh"><span><span class="nn">NOTA 4</span>Cuentas por Cobrar</span><span class="warn">$620.000</span></div><div class="nb2"><strong>Felipe Vargas ($470.000):</strong> 7 puntos × $50.000 + 3 puntos × $40.000, con pago acordado para el 15 de noviembre de 2026. <strong>Camilo Cuellar ($150.000):</strong> 3 puntos × $50.000, con pago acordado para el 15 de noviembre de 2026. De ese valor, $50.000 (1 punto) corresponden a la deuda anterior que venció el 31/10 y quedó incluida en el pago estimado del 15/11; los otros $100.000 son de la venta de 2 puntos. Los 2 últimos puntos vendidos por Camilo el 06/11 ($70.000) ya fueron pagados.</div></div>
-  <div class="nota"><div class="nh"><span><span class="nn">NOTA 5</span>Inventarios</span><span class="bl">$0</span></div><div class="nb2">Las cocinas se agotaron con la venta de los últimos 2 puntos el 6 de noviembre de 2026. No queda inventario. Los puntos de $50.000 se vendieron más rápido porque a los vendedores se les daba mayor margen por ellos.</div></div>
-  <div class="nota"><div class="nh"><span><span class="nn">NOTA 6</span>Deudas y Préstamos</span><span class="neg">$100.000</span></div><div class="nb2"><strong>Mamá Nancy:</strong> deuda de $260.000 adquirida para fines distintos a las cocinas; cancelada en su totalidad con $165.000 de la caja de la empresa y $95.000 provenientes del préstamo de Eugenia. Al no estar relacionada con la inversión ni con el capital de los socios, su pago se reconoce como gasto no operacional por $260.000. <strong>Eugenia:</strong> préstamo de $100.000 recibido para completar el pago a Mamá Nancy. Saldo pendiente: <strong>$100.000</strong>, sin intereses y sin fecha de pago definida; aún no se ha pagado. Al cancelarse: Db. Préstamo Eugenia / Cr. Caja.</div></div>
-  <div class="nota"><div class="nh"><span><span class="nn">NOTA 7</span>Patrimonio</span><span class="bl">$897.000</span></div><div class="nb2">El patrimonio se compone del capital aportado por los socios ($1.200.000, equivalente a las dos cocinas) y el resultado acumulado de ($303.000), que incluye la pérdida operacional de los puntos después de comisiones ($43.000) y el pago de la deuda de Mamá Nancy ($260.000). La deuda de Mamá Nancy no forma parte del capital de los socios. Si se cobra todo lo pendiente ($620.000) y se paga a Eugenia ($100.000), la caja final sería de $897.000, equivalente al patrimonio. No se ha definido distribución entre socios.</div></div>
-  <div class="nota"><div class="nh"><span><span class="nn">NOTA 8</span>Comisiones y Gastos</span><span class="neg">($208.000)</span></div><div class="nb2"><strong>Comisiones a vendedores:</strong> se pagaron $208.000 en comisiones a razón de $6.500 por punto vendido: Felipe Vargas 21 puntos = $136.500 (03/11) y Camilo Cuellar 11 puntos = $71.500 ($58.500 el 03/11 y $13.000 el 06/11 por los 2 últimos puntos). Se pagaron sobre todos los puntos vendidos, incluidos los que aún están por cobrar. <strong>Domicilios y envíos:</strong> no hubo costos. <strong>Intereses:</strong> el préstamo de Eugenia es sin intereses.</div></div>
-  <div class="nota"><div class="nh"><span><span class="nn">NOTA 9</span>Eventos Posteriores</span></div><div class="nb2">El 15 de noviembre de 2026 se estima el cobro de $620.000 (Felipe $470.000 y Camilo $150.000, de los cuales $50.000 vencieron el 31/10). Con su recaudo, la caja pasaría de $377.000 a $997.000; tras pagar a Eugenia ($100.000) quedaría en $897.000, sin deudas.</div></div>
-  <div class="nota"><div class="nh"><span><span class="nn">NOTA 10</span>Control por Gramos — Recomendación</span></div><div class="nb2">Las cocinas se trabajan por gramos: los puntos de $50.000 son de 1 gr y los de menor valor son de aproximadamente 0,7 gr. Como las cocinas no se pesaron antes de venderlas, el total de puntos se estimó en 44 y el real resultó ser 32, lo que subió el costo por punto de $27.273 a $37.500. Aproximación con lo vendido: 14 puntos de 1 gr + 18 puntos de ~0,7 gr (≈12,6 gr) ≈ 26,6 gr en total, es decir, ≈$45.100 de costo por gramo ($1.200.000 ÷ 26,6). En la próxima cocina se recomienda pesar todo antes de vender para calcular con exactitud el costo por gramo, el costo de cada tipo de punto y el precio mínimo de venta. Con este costo, un punto de 0,7 gr cuesta ≈$31.600 y uno de 1 gr ≈$45.100, antes de comisiones.</div></div>
+  <div class="nota"><div class="nh"><span><span class="nn">NOTA 1</span>Información General</span></div><div class="nb2">MyLion es un negocio de reventa de iPhones y accesorios que inicia operaciones en diciembre de 2026, partiendo de cero. Maneja equipos (iPhones), accesorios (cargadores, cables y vidrios templados) y un repuesto. Fecha de corte: 21 de diciembre de 2026.</div></div>
+  <div class="nota"><div class="nh"><span><span class="nn">NOTA 2</span>Políticas Contables</span></div><div class="nb2"><strong>Base:</strong> NIIF para Pymes. <strong>Moneda:</strong> COP. <strong>Inventarios:</strong> se registran al costo de adquisición por unidad; los ítems cuyo costo aún no se conoce se llevan en unidades con valor $0 hasta que se defina. <strong>Ingresos:</strong> reconocidos al momento de la venta. <strong>Repuestos:</strong> se mantienen aparte del inventario de venta y su costo se carga al equipo en que se usen.</div></div>
+  <div class="nota"><div class="nh"><span><span class="nn">NOTA 3</span>Caja y Equivalentes</span><span>$436.000</span></div><div class="nb2">Saldo calculado: aporte de capital supuesto de $270.000, menos $270.000 de compra del iPhone 11 vendido, más $436.000 del cobro de su venta = <strong>$436.000</strong>. Se asume que la venta fue cobrada en su totalidad. Saldo pendiente de verificar.</div></div>
+  <div class="nota"><div class="nh"><span><span class="nn">NOTA 4</span>Inventarios</span><span>50 unidades</span></div><div class="nb2"><strong>Equipos:</strong> 1 iPhone 11 en stock, precio objetivo $450.000. <strong>Cargadores y cables (13):</strong> 8 cargadores Apple Lightning genéricos completos, 2 marranitos (cabezas de cargador sueltas), 2 cables Lightning y 1 cable tipo C. <strong>Vidrios templados (35):</strong> 9 de iPhone 13, 15 de iPhone 12 (compatibles con 12 Pro) y 11 de iPhone 11 (compatibles con XR). <strong>Repuestos (1):</strong> puerto de carga de iPhone 11. Ningún ítem tiene aún costo registrado, por lo que el inventario se presenta con valor $0.</div></div>
+  <div class="nota"><div class="nh"><span><span class="nn">NOTA 5</span>Repuestos</span></div><div class="nb2">El puerto de carga de iPhone 11 se inventarió como repuesto, separado del inventario de venta, porque solo se usa si surge una venta o si un equipo disponible requiere esa reparación. Su costo se debe registrar para poder cargarlo al equipo correspondiente cuando se utilice.</div></div>
+  <div class="nota"><div class="nh"><span><span class="nn">NOTA 6</span>Patrimonio y Supuestos</span><span>$436.000</span></div><div class="nb2">El patrimonio incluye un capital aportado de $270.000, supuesto como el monto necesario para financiar el iPhone 11 vendido, más la utilidad acumulada de $166.000. El capital real aportado por los socios y la forma en que se pagaron los demás ítems del inventario deben confirmarse; al registrarlos, el capital y el balance se ajustarán. No se ha definido distribución entre socios.</div></div>
+  <div class="nota"><div class="nh"><span><span class="nn">NOTA 7</span>Pendientes por Definir</span></div><div class="nb2">1) Costo de compra del iPhone 11 en stock, de cada accesorio y del repuesto. 2) Precio de venta de cada accesorio. 3) Fecha exacta de la venta del iPhone 11 y forma de pago. 4) Capital aportado por los socios. 5) Comisiones, envíos y otros gastos operacionales, si los hay. 6) Control por unidad o por lote de los vidrios y cargadores para saber el costo exacto de cada uno.</div></div>
 </div>
 
 <script>
-const M={db:0,ve:1,de:2,bg:3,er:4,inv:5,no:6};
+const M={db:0,inv:1,ve:2,bg:3,er:4,no:5};
 function S(id){
   document.querySelectorAll('.pane').forEach(p=>p.classList.remove('on'));
   document.querySelectorAll('.tab').forEach(t=>t.classList.remove('on'));
