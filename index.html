@@ -68,7 +68,7 @@ tr:last-child td{border-bottom:none}
 .prog-h{display:flex;justify-content:space-between;font-size:11px;color:var(--i2);margin-bottom:8px;font-weight:600}
 .bar{height:12px;background:var(--c3);border-radius:8px;overflow:hidden}
 .bar i{display:block;height:100%;width:100%;background:#000}
-.bar i.b2{width:55.3%}
+.bar i.b2{width:52.8%}
 .prog-f{display:flex;justify-content:space-between;font-size:10px;color:var(--i3);margin-top:6px}
 @media(max-width:700px){.kpis{grid-template-columns:repeat(2,1fr)}.g2,.db-g{grid-template-columns:1fr}.pane{padding:12px}.hdr-t{flex-direction:column;align-items:flex-start;gap:8px}.hdr-m{text-align:left}}
 </style>
@@ -77,15 +77,15 @@ tr:last-child td{border-bottom:none}
 <div class="hdr">
   <div class="hdr-t">
     <div class="brand"><img class="logo" src="logo.png" alt="MyLion" onerror="this.style.display='none'"><div><h1>MYLION</h1><p>Reventa de iPhones y Accesorios · Estados Financieros</p></div></div>
-    <div class="hdr-m"><b>Corte: 23 Dic 2026</b><br>Inicio de operaciones · COP<br>Moneda: pesos colombianos</div>
+    <div class="hdr-m"><b>Corte: 25 Dic 2026</b><br>Inicio de operaciones · COP<br>Moneda: pesos colombianos</div>
   </div>
 </div>
 <div class="kpis">
-  <div class="kpi"><div class="kl">Ventas Totales</div><div class="kv">$836.000</div><div class="kd">2 iPhones vendidos</div></div>
-  <div class="kpi"><div class="kl">Utilidad Neta</div><div class="kv">$142.500</div><div class="kd">Margen 17,0% · tras gastos de $98.500</div></div>
-  <div class="kpi"><div class="kl">Caja Actual</div><div class="kv">$12.500</div><div class="kd">Calculada · pendiente verificar</div></div>
-  <div class="kpi"><div class="kl">Inventario</div><div class="kv">$1.943.000</div><div class="kd">1 iPhone 16 + 45 accesorios</div></div>
-  <div class="kpi"><div class="kl">Patrimonio</div><div class="kv">$855.500</div><div class="kd">Deudas por pagar: $1.100.000</div></div>
+  <div class="kpi"><div class="kl">Ventas Totales</div><div class="kv">$2.786.000</div><div class="kd">3 iPhones vendidos</div></div>
+  <div class="kpi"><div class="kl">Utilidad Neta</div><div class="kv">$350.500</div><div class="kd">Margen 12,6% · tras gastos de $113.500</div></div>
+  <div class="kpi"><div class="kl">Caja Actual</div><div class="kv">$397.500</div><div class="kd">Calculada · pendiente verificar</div></div>
+  <div class="kpi"><div class="kl">Inventario</div><div class="kv">$566.000</div><div class="kd">1 iPhone 11 + 43 accesorios</div></div>
+  <div class="kpi"><div class="kl">Patrimonio</div><div class="kv">$1.063.500</div><div class="kd">Sin deudas · Por cobrar $100.000</div></div>
 </div>
 <div class="tabs">
   <div class="tab on" onclick="S('db')">Resumen</div>
@@ -99,23 +99,26 @@ tr:last-child td{border-bottom:none}
 <!-- RESUMEN -->
 <div class="pane on" id="tab-db">
   <div class="prog">
-    <div class="prog-h"><span>iPhones vendidos</span><span>2 de 3 equipos · 66,7%</span></div>
-    <div class="bar"><i style="width:66.7%"></i></div>
-    <div class="prog-f"><span>2 vendidos</span><span>1 en stock (iPhone 16)</span></div>
+    <div class="prog-h"><span>iPhones vendidos</span><span>3 de 4 equipos · 75,0%</span></div>
+    <div class="bar"><i style="width:75%"></i></div>
+    <div class="prog-f"><span>3 vendidos</span><span>1 en stock (iPhone 11 blanco)</span></div>
   </div>
   <div class="db-g">
-    <div class="db-c"><div class="db-l">iPhones Vendidos</div><div class="db-v">2</div><div class="db-s">2 × iPhone 11</div></div>
-    <div class="db-c"><div class="db-l">iPhones en Stock</div><div class="db-v">1</div><div class="db-s">iPhone 16 128GB · $1.715.000 al costo</div></div>
-    <div class="db-c"><div class="db-l">Accesorios en Stock</div><div class="db-v">45</div><div class="db-s">11 cargadores/cables · 34 vidrios · $228.000 al costo</div></div>
-    <div class="db-c"><div class="db-l">Ventas</div><div class="db-v">$836.000</div><div class="db-s">$436.000 + $400.000 · cobradas</div></div>
-    <div class="db-c"><div class="db-l">Costo de Ventas</div><div class="db-v">$595.000</div><div class="db-s">iPhone #1 $270.000 + iPhone #2 $325.000</div></div>
-    <div class="db-c"><div class="db-l">Utilidad Bruta</div><div class="db-v">$241.000</div><div class="db-s">28,8% sobre ventas · ROI 40,5% sobre costo</div></div>
+    <div class="db-c"><div class="db-l">iPhones Vendidos</div><div class="db-v">3</div><div class="db-s">2 × iPhone 11 + 1 × iPhone 16</div></div>
+    <div class="db-c"><div class="db-l">iPhones en Stock</div><div class="db-v">1</div><div class="db-s">iPhone 11 blanco 128GB · $350.000 al costo</div></div>
+    <div class="db-c"><div class="db-l">Accesorios en Stock</div><div class="db-v">43</div><div class="db-s">9 cargadores/cables · 34 vidrios · $216.000 al costo</div></div>
+    <div class="db-c"><div class="db-l">Ventas</div><div class="db-v">$2.786.000</div><div class="db-s">$436.000 + $400.000 + $1.950.000</div></div>
+    <div class="db-c"><div class="db-l">Costo de Ventas</div><div class="db-v">$2.322.000</div><div class="db-s">iPhone 11 #1 $270.000 + #2 $325.000 + iPhone 16 $1.727.000</div></div>
+    <div class="db-c"><div class="db-l">Utilidad Bruta</div><div class="db-v">$464.000</div><div class="db-s">16,7% sobre ventas · ROI 20,0% sobre costo</div></div>
     <div class="db-c"><div class="db-l">Gastos Operacionales</div><div class="db-v">$98.500</div><div class="db-s">$34.000 del 22 Dic + $64.500 del 23 Dic</div></div>
-    <div class="db-c"><div class="db-l">Utilidad Neta</div><div class="db-v">$142.500</div><div class="db-s">17,0% sobre ventas · 20,0% sobre el capital</div></div>
-    <div class="db-c"><div class="db-l">Patrimonio</div><div class="db-v">$855.500</div><div class="db-s">Capital $713.000 + Utilidad $142.500</div></div>
-    <div class="db-c"><div class="db-l">Deudas por Pagar</div><div class="db-v">$1.100.000</div><div class="db-s">Felipe Vargas $1.000.000 + Daniela Leal $100.000</div></div>
-    <div class="db-c"><div class="db-l">Vencimiento de Deudas</div><div class="db-v">Lun 28 Dic</div><div class="db-s">Ambos préstamos, sin intereses · a más tardar</div></div>
-    <div class="db-c"><div class="db-l">Utilidad Proyectada iPhone 16</div><div class="db-v">$185.000</div><div class="db-s">Venta estimada $1.900.000 − costo $1.715.000 · aún no reconocida</div></div>
+    <div class="db-c"><div class="db-l">Utilidad Neta</div><div class="db-v">$350.500</div><div class="db-s">12,6% sobre ventas · 49,2% sobre el capital</div></div>
+    <div class="db-c"><div class="db-l">Patrimonio</div><div class="db-v">$1.063.500</div><div class="db-s">Capital $713.000 + Utilidad $350.500</div></div>
+    <div class="db-c"><div class="db-l">Caja Actual</div><div class="db-v">$397.500</div><div class="db-s">Tras cobrar $1.500.000, pagar $1.100.000 de deudas y $15.000 de multa bancaria</div></div>
+    <div class="db-c"><div class="db-l">Por Cobrar</div><div class="db-v">$100.000</div><div class="db-s">Valeria Ramírez · saldo de la venta del iPhone 16</div></div>
+    <div class="db-c"><div class="db-l">Gastos Financieros</div><div class="db-v">$15.000</div><div class="db-s">Multa del banco al pagar la deuda de Daniela · sin deudas pendientes</div></div>
+    <div class="db-c"><div class="db-l">Préstamos Pagados</div><div class="db-v">$1.100.000</div><div class="db-s">Felipe Vargas $1.000.000 + Daniela Leal $100.000 · pagados el 24 Dic</div></div>
+    <div class="db-c"><div class="db-l">Utilidad Proyectada iPhone 11 Blanco</div><div class="db-v">$150.000</div><div class="db-s">Venta estimada $500.000 − costo $350.000 · aún no reconocida</div></div>
+    <div class="db-c"><div class="db-l">Utilidad Promedio por iPhone</div><div class="db-v">$154.667</div><div class="db-s">$464.000 ÷ 3 iPhones vendidos</div></div>
   </div>
   <div class="box">
     <div class="bh">Rentabilidad por Equipo <em>iPhones vendidos</em></div>
@@ -124,23 +127,24 @@ tr:last-child td{border-bottom:none}
       <tbody>
       <tr><td>iPhone 11 (#1)</td><td class="r">$270.000</td><td class="r">$436.000</td><td class="r">$166.000</td><td class="r">38,1%</td><td class="r">61,5%</td></tr>
       <tr><td>iPhone 11 (#2)</td><td class="r">$325.000</td><td class="r">$400.000</td><td class="r">$75.000</td><td class="r">18,8%</td><td class="r">23,1%</td></tr>
-      <tr class="rtot"><td><strong>TOTAL</strong></td><td class="r"><strong>$595.000</strong></td><td class="r"><strong>$836.000</strong></td><td class="r"><strong>$241.000</strong></td><td class="r"><strong>28,8%</strong></td><td class="r"><strong>40,5%</strong></td></tr>
+      <tr><td>iPhone 16 128GB</td><td class="r">$1.727.000</td><td class="r">$1.950.000</td><td class="r">$223.000</td><td class="r">11,4%</td><td class="r">12,9%</td></tr>
+      <tr class="rtot"><td><strong>TOTAL</strong></td><td class="r"><strong>$2.322.000</strong></td><td class="r"><strong>$2.786.000</strong></td><td class="r"><strong>$464.000</strong></td><td class="r"><strong>16,7%</strong></td><td class="r"><strong>20,0%</strong></td></tr>
       <tr class="rg"><td colspan="6">Proyección — equipo en stock</td></tr>
-      <tr><td>iPhone 16 128GB <span class="mu">(estimado)</span></td><td class="r">$1.715.000</td><td class="r">$1.900.000</td><td class="r">$185.000</td><td class="r">9,7%</td><td class="r">10,8%</td></tr>
+      <tr><td>iPhone 11 blanco 128GB <span class="mu">(estimado)</span></td><td class="r">$350.000</td><td class="r">$500.000</td><td class="r">$150.000</td><td class="r">30,0%</td><td class="r">42,9%</td></tr>
       </tbody>
     </table>
-    <div class="note">El iPhone 11 #2 no tuvo costo de compra; su costo es de reparación ($310.000) más $15.000 de accesorios incluidos en la venta. Ver Nota 9. La fila del iPhone 16 es solo una proyección con el precio de venta estimado; no está incluida en los totales. Ver Nota 11.</div>
+    <div class="note">El iPhone 11 #2 no tuvo costo de compra; su costo es de reparación ($310.000) más $15.000 de accesorios incluidos en la venta (Nota 9). El iPhone 16 se vendió en $1.950.000, parte en efectivo, parte con un iPhone 11 recibido y $100.000 por cobrar a Valeria Ramírez, e incluyó un marranito y un cable tipo C (Notas 11 y 12). La fila del iPhone 11 blanco es solo una proyección con el precio de venta estimado; no está incluida en los totales.</div>
   </div>
   <div class="box">
     <div class="bh">Valoración del Inventario <em>Costos registrados vs. pendientes</em></div>
     <table>
       <thead><tr><th style="text-align:left">Concepto</th><th>Unidades</th><th>Costo registrado</th><th>Precio de venta</th></tr></thead>
       <tbody>
-      <tr><td>iPhone 16 128GB · batería 91%</td><td class="r">1</td><td class="r">$1.715.000</td><td class="r">$1.900.000 <span class="mu">(est.)</span></td></tr>
-      <tr><td>Cargadores, marranitos y cables</td><td class="r">11</td><td class="r">$126.000</td><td class="r mu">por definir</td></tr>
+      <tr><td>iPhone 11 blanco 128GB <span class="mu">(recibido en parte de pago)</span></td><td class="r">1</td><td class="r">$350.000</td><td class="r">$500.000 <span class="mu">(est.)</span></td></tr>
+      <tr><td>Cargadores, marranitos y cables</td><td class="r">9</td><td class="r">$114.000</td><td class="r mu">por definir</td></tr>
       <tr><td>Vidrios templados</td><td class="r">34</td><td class="r">$102.000</td><td class="r mu">por definir</td></tr>
       <tr><td>Repuestos: 2 puertos de carga iPhone 11 y 1 batería al 68%</td><td class="r">3</td><td class="r">$0</td><td class="r mu">no aplica</td></tr>
-      <tr class="rtot"><td><strong>TOTAL</strong></td><td class="r"><strong>49</strong></td><td class="r"><strong>$1.943.000</strong></td><td class="r"></td></tr>
+      <tr class="rtot"><td><strong>TOTAL</strong></td><td class="r"><strong>47</strong></td><td class="r"><strong>$566.000</strong></td><td class="r"></td></tr>
       </tbody>
     </table>
     <div class="note">Los costos de los accesorios son estimados dentro del total real de $243.000 (ver Nota 8). Los repuestos se registran a $0 por el momento.</div>
@@ -150,34 +154,35 @@ tr:last-child td{border-bottom:none}
 <!-- INVENTARIO -->
 <div class="pane" id="tab-inv">
   <div class="box">
-    <div class="bh">Equipos — iPhones <em>3 registrados · 2 vendidos · 1 en stock</em></div>
+    <div class="bh">Equipos — iPhones <em>4 registrados · 3 vendidos · 1 en stock</em></div>
     <table>
       <thead><tr><th style="text-align:left">Equipo</th><th>Estado</th><th>Costo</th><th>Precio</th><th>Utilidad</th><th>Margen</th></tr></thead>
       <tbody>
       <tr><td>iPhone 11 (#1)</td><td class="r"><span class="chip ck">VENDIDO ✓</span></td><td class="r">$270.000</td><td class="r">$436.000</td><td class="r">$166.000</td><td class="r">38,1%</td></tr>
       <tr><td>iPhone 11 (#2) <span class="mu">· 22 Dic</span></td><td class="r"><span class="chip ck">VENDIDO ✓</span></td><td class="r">$325.000</td><td class="r">$400.000</td><td class="r">$75.000</td><td class="r">18,8%</td></tr>
-      <tr><td>iPhone 16 128GB <span class="mu">· 23 Dic · batería 91%</span></td><td class="r"><span class="chip cd">EN STOCK</span></td><td class="r">$1.715.000</td><td class="r">$1.900.000 <span class="mu">(est.)</span></td><td class="r">$185.000 <span class="mu">(proy.)</span></td><td class="r">9,7%</td></tr>
+      <tr><td>iPhone 16 128GB <span class="mu">· comprado 23 Dic · batería 91%</span></td><td class="r"><span class="chip ck">VENDIDO ✓</span></td><td class="r">$1.727.000</td><td class="r">$1.950.000</td><td class="r">$223.000</td><td class="r">11,4%</td></tr>
+      <tr><td>iPhone 11 blanco 128GB (#3) <span class="mu">· recibido en parte de pago</span></td><td class="r"><span class="chip cd">EN STOCK</span></td><td class="r">$350.000</td><td class="r">$500.000 <span class="mu">(est.)</span></td><td class="r">$150.000 <span class="mu">(proy.)</span></td><td class="r">30,0%</td></tr>
       </tbody>
     </table>
-    <div class="note">Costo del iPhone 11 #2: compra $0 + reparación $310.000 + accesorios incluidos $15.000. Costo del iPhone 16: compra $1.450.000 + cambio de pantalla $265.000 = $1.715.000 (muy buen estado, batería al 91%; la pantalla estaba rayada). La utilidad y el margen del iPhone 16 son proyectados con el precio de venta estimado.</div>
+    <div class="note">Costo del iPhone 11 #2: compra $0 + reparación $310.000 + accesorios incluidos $15.000. Costo del iPhone 16: compra $1.450.000 + cambio de pantalla $265.000 + accesorios incluidos $12.000 (marranito y cable tipo C) = $1.727.000 (muy buen estado, batería al 91%; la pantalla estaba rayada). Se vendió en $1.950.000 (utilidad $223.000). Costo del iPhone 11 blanco: $350.000, valor acordado al recibirlo en parte de pago del iPhone 16; su utilidad y margen son proyectados con el precio de venta estimado de $500.000.</div>
   </div>
   <div class="box">
-    <div class="bh">Accesorios <em>45 unidades · $228.000 al costo</em></div>
+    <div class="bh">Accesorios <em>43 unidades · $216.000 al costo</em></div>
     <table>
       <thead><tr><th style="text-align:left">Categoría</th><th style="text-align:left">Producto</th><th>Cantidad</th><th>Costo unit. (est.)</th><th>Valor al costo</th></tr></thead>
       <tbody>
       <tr class="rg"><td colspan="5">Cargadores y cables</td></tr>
       <tr><td>Cargador</td><td>Cargador Apple Lightning genérico (completo)</td><td class="r">8</td><td class="r">$13.500</td><td class="r">$108.000</td></tr>
-      <tr><td>Cargador</td><td>Marranito (cabeza del cargador, suelto)</td><td class="r">1</td><td class="r">$6.000</td><td class="r">$6.000</td></tr>
+      <tr><td>Cargador</td><td>Marranito (cabeza del cargador, suelto)</td><td class="r">0</td><td class="r">$6.000</td><td class="r">$0</td></tr>
       <tr><td>Cable</td><td>Cable tipo Lightning</td><td class="r">1</td><td class="r">$6.000</td><td class="r">$6.000</td></tr>
-      <tr><td>Cable</td><td>Cable tipo C</td><td class="r">1</td><td class="r">$6.000</td><td class="r">$6.000</td></tr>
-      <tr class="rsub"><td colspan="2"><strong>Subtotal cargadores y cables</strong></td><td class="r"><strong>11</strong></td><td></td><td class="r"><strong>$126.000</strong></td></tr>
+      <tr><td>Cable</td><td>Cable tipo C</td><td class="r">0</td><td class="r">$6.000</td><td class="r">$0</td></tr>
+      <tr class="rsub"><td colspan="2"><strong>Subtotal cargadores y cables</strong></td><td class="r"><strong>9</strong></td><td></td><td class="r"><strong>$114.000</strong></td></tr>
       <tr class="rg"><td colspan="5">Vidrios templados</td></tr>
       <tr><td>Vidrio</td><td>iPhone 13</td><td class="r">9</td><td class="r">$3.000</td><td class="r">$27.000</td></tr>
       <tr><td>Vidrio</td><td>iPhone 12 <span class="mu">(también sirve al 12 Pro)</span></td><td class="r">15</td><td class="r">$3.000</td><td class="r">$45.000</td></tr>
       <tr><td>Vidrio</td><td>iPhone 11 <span class="mu">(también sirve al XR)</span></td><td class="r">10</td><td class="r">$3.000</td><td class="r">$30.000</td></tr>
       <tr class="rsub"><td colspan="2"><strong>Subtotal vidrios templados</strong></td><td class="r"><strong>34</strong></td><td></td><td class="r"><strong>$102.000</strong></td></tr>
-      <tr class="rtot"><td colspan="2"><strong>TOTAL ACCESORIOS</strong></td><td class="r"><strong>45</strong></td><td></td><td class="r"><strong>$228.000</strong></td></tr>
+      <tr class="rtot"><td colspan="2"><strong>TOTAL ACCESORIOS</strong></td><td class="r"><strong>43</strong></td><td></td><td class="r"><strong>$216.000</strong></td></tr>
       </tbody>
     </table>
     <div class="note">Cobertura de vidrios por modelo: iPhone 13 → 9 · iPhone 12 y 12 Pro → 15 · iPhone 11 y XR → 10. Los costos unitarios son estimados: el total real de $243.000 se repartió según el precio relativo habitual de cada producto.</div>
@@ -185,32 +190,32 @@ tr:last-child td{border-bottom:none}
   <div class="box">
     <div class="bh">Movimiento de Accesorios <em>Compra inicial vs. salidas</em></div>
     <table>
-      <thead><tr><th style="text-align:left">Producto</th><th>Compra inicial</th><th>Salida 22/12</th><th>Saldo</th><th>Costo de la salida</th></tr></thead>
+      <thead><tr><th style="text-align:left">Producto</th><th>Compra inicial</th><th>Salida 22/12</th><th>Salida 24/12</th><th>Saldo</th><th>Costo de las salidas</th></tr></thead>
       <tbody>
-      <tr><td>Cargador completo</td><td class="r">8</td><td class="r mu">0</td><td class="r">8</td><td class="r mu">$0</td></tr>
-      <tr><td>Marranito suelto</td><td class="r">2</td><td class="r">(1)</td><td class="r">1</td><td class="r">$6.000</td></tr>
-      <tr><td>Cable Lightning</td><td class="r">2</td><td class="r">(1)</td><td class="r">1</td><td class="r">$6.000</td></tr>
-      <tr><td>Cable tipo C</td><td class="r">1</td><td class="r mu">0</td><td class="r">1</td><td class="r mu">$0</td></tr>
-      <tr><td>Vidrio iPhone 13</td><td class="r">9</td><td class="r mu">0</td><td class="r">9</td><td class="r mu">$0</td></tr>
-      <tr><td>Vidrio iPhone 12 / 12 Pro</td><td class="r">15</td><td class="r mu">0</td><td class="r">15</td><td class="r mu">$0</td></tr>
-      <tr><td>Vidrio iPhone 11 / XR</td><td class="r">11</td><td class="r">(1)</td><td class="r">10</td><td class="r">$3.000</td></tr>
-      <tr class="rtot"><td><strong>TOTAL</strong></td><td class="r"><strong>48</strong></td><td class="r"><strong>(3)</strong></td><td class="r"><strong>45</strong></td><td class="r"><strong>$15.000</strong></td></tr>
+      <tr><td>Cargador completo</td><td class="r">8</td><td class="r mu">0</td><td class="r mu">0</td><td class="r">8</td><td class="r mu">$0</td></tr>
+      <tr><td>Marranito suelto</td><td class="r">2</td><td class="r">(1)</td><td class="r">(1)</td><td class="r">0</td><td class="r">$12.000</td></tr>
+      <tr><td>Cable Lightning</td><td class="r">2</td><td class="r">(1)</td><td class="r mu">0</td><td class="r">1</td><td class="r">$6.000</td></tr>
+      <tr><td>Cable tipo C</td><td class="r">1</td><td class="r mu">0</td><td class="r">(1)</td><td class="r">0</td><td class="r">$6.000</td></tr>
+      <tr><td>Vidrio iPhone 13</td><td class="r">9</td><td class="r mu">0</td><td class="r mu">0</td><td class="r">9</td><td class="r mu">$0</td></tr>
+      <tr><td>Vidrio iPhone 12 / 12 Pro</td><td class="r">15</td><td class="r mu">0</td><td class="r mu">0</td><td class="r">15</td><td class="r mu">$0</td></tr>
+      <tr><td>Vidrio iPhone 11 / XR</td><td class="r">11</td><td class="r">(1)</td><td class="r mu">0</td><td class="r">10</td><td class="r">$3.000</td></tr>
+      <tr class="rtot"><td><strong>TOTAL</strong></td><td class="r"><strong>48</strong></td><td class="r"><strong>(3)</strong></td><td class="r"><strong>(2)</strong></td><td class="r"><strong>43</strong></td><td class="r"><strong>$27.000</strong></td></tr>
       </tbody>
     </table>
-    <div class="note">Los 3 accesorios que salieron (1 vidrio de iPhone 11, 1 marranito y 1 cable Lightning) se entregaron junto con el iPhone 11 #2, incluidos en el precio de $400.000.</div>
+    <div class="note">Salida del 22/12: 1 vidrio de iPhone 11, 1 marranito y 1 cable Lightning, entregados con el iPhone 11 #2 (costo $15.000). Salida del 24/12: 1 marranito y 1 cable tipo C, entregados con el iPhone 16 (costo $12.000). En ambos casos van incluidos en el precio de venta.</div>
   </div>
   <div class="box">
     <div class="bh">Distribución del Costo <em>Inventario actual de accesorios</em></div>
     <table>
       <thead><tr><th style="text-align:left">Grupo</th><th>Unidades en stock</th><th>Costo total</th><th>% del costo</th><th>Costo promedio por unidad</th></tr></thead>
       <tbody>
-      <tr><td>Cargadores, marranitos y cables</td><td class="r">11</td><td class="r">$126.000</td><td class="r">55,3%</td><td class="r">$11.455</td></tr>
-      <tr><td>Vidrios templados</td><td class="r">34</td><td class="r">$102.000</td><td class="r">44,7%</td><td class="r">$3.000</td></tr>
-      <tr class="rtot"><td><strong>TOTAL</strong></td><td class="r"><strong>45</strong></td><td class="r"><strong>$228.000</strong></td><td class="r"><strong>100%</strong></td><td class="r"><strong>$5.067</strong></td></tr>
+      <tr><td>Cargadores, marranitos y cables</td><td class="r">9</td><td class="r">$114.000</td><td class="r">52,8%</td><td class="r">$12.667</td></tr>
+      <tr><td>Vidrios templados</td><td class="r">34</td><td class="r">$102.000</td><td class="r">47,2%</td><td class="r">$3.000</td></tr>
+      <tr class="rtot"><td><strong>TOTAL</strong></td><td class="r"><strong>43</strong></td><td class="r"><strong>$216.000</strong></td><td class="r"><strong>100%</strong></td><td class="r"><strong>$5.023</strong></td></tr>
       </tbody>
     </table>
     <div class="bar" style="margin:12px 16px 4px"><i class="b2"></i></div>
-    <div class="prog-f" style="padding:0 16px 12px"><span>Cargadores y cables 55,3%</span><span>Vidrios 44,7%</span></div>
+    <div class="prog-f" style="padding:0 16px 12px"><span>Cargadores y cables 52,8%</span><span>Vidrios 47,2%</span></div>
   </div>
   <div class="box">
     <div class="bh">Repuestos <em>No son inventario de venta</em></div>
@@ -229,16 +234,17 @@ tr:last-child td{border-bottom:none}
 <!-- VENTAS -->
 <div class="pane" id="tab-ve">
   <div class="box">
-    <div class="bh">Ventas Realizadas <em>Corte 23 Dic 2026</em></div>
+    <div class="bh">Ventas Realizadas <em>Corte 25 Dic 2026</em></div>
     <table>
       <thead><tr><th style="text-align:left">Fecha</th><th style="text-align:left">Producto</th><th>Costo</th><th>Precio</th><th>Utilidad</th><th>Margen</th><th>Estado</th></tr></thead>
       <tbody>
       <tr><td>Dic 2026</td><td>iPhone 11 (#1)</td><td class="r">$270.000</td><td class="r">$436.000</td><td class="r">$166.000</td><td class="r">38,1%</td><td class="r"><span class="chip ck">COBRADO ✓</span></td></tr>
       <tr><td>22 Dic 2026</td><td>iPhone 11 (#2) + vidrio, marranito y cable</td><td class="r">$325.000</td><td class="r">$400.000</td><td class="r">$75.000</td><td class="r">18,8%</td><td class="r"><span class="chip ck">COBRADO ✓</span></td></tr>
-      <tr class="rtot"><td colspan="2"><strong>TOTAL</strong></td><td class="r"><strong>$595.000</strong></td><td class="r"><strong>$836.000</strong></td><td class="r"><strong>$241.000</strong></td><td class="r"><strong>28,8%</strong></td><td></td></tr>
+      <tr><td>24 Dic 2026</td><td>iPhone 16 128GB + marranito y cable tipo C</td><td class="r">$1.727.000</td><td class="r">$1.950.000</td><td class="r">$223.000</td><td class="r">11,4%</td><td class="r"><span class="chip cd">SALDO $100.000</span></td></tr>
+      <tr class="rtot"><td colspan="2"><strong>TOTAL</strong></td><td class="r"><strong>$2.322.000</strong></td><td class="r"><strong>$2.786.000</strong></td><td class="r"><strong>$464.000</strong></td><td class="r"><strong>16,7%</strong></td><td></td></tr>
       </tbody>
     </table>
-    <div class="note">Aún no se han vendido accesorios por separado. El iPhone 16 (comprado el 23 Dic) está en stock y aparecerá aquí cuando se venda.</div>
+    <div class="note">Aún no se han vendido accesorios por separado. El iPhone 11 blanco (recibido en parte de pago del iPhone 16) está en stock y aparecerá aquí cuando se venda.</div>
   </div>
   <div class="box">
     <div class="bh">Costo del iPhone 11 #2 <em>Sin costo de compra · solo reparación</em></div>
@@ -255,3 +261,197 @@ tr:last-child td{border-bottom:none}
       <tr class="rtot"><td colspan="2"><strong>COSTO TOTAL DEL EQUIPO VENDIDO</strong></td><td class="r"><strong>$325.000</strong></td></tr>
       </tbody>
     </table>
+    <div class="note">De los $310.000 de reparación, $200.000 los puso el dueño directamente (no pasaron por la caja) y $110.000 salieron de la caja, de lo cobrado en la primera venta.</div>
+  </div>
+  <div class="box">
+    <div class="bh">Venta del iPhone 16 <em>24 Dic 2026 · Precio $1.950.000 · cobro parcial</em></div>
+    <table>
+      <thead><tr><th style="text-align:left">Forma de pago</th><th style="text-align:left">Detalle</th><th>Valor</th></tr></thead>
+      <tbody>
+      <tr><td>Dinero recibido</td><td>Ingresó a la caja</td><td class="r">$1.500.000</td></tr>
+      <tr><td>Equipo recibido en parte de pago</td><td>iPhone 11 blanco 128GB, valorado en $350.000 (a inventario)</td><td class="r">$350.000</td></tr>
+      <tr><td>Saldo pendiente de cobro</td><td>Cuenta por cobrar a Valeria Ramírez</td><td class="r">$100.000</td></tr>
+      <tr class="rtot"><td colspan="2"><strong>PRECIO TOTAL DE LA VENTA</strong></td><td class="r"><strong>$1.950.000</strong></td></tr>
+      </tbody>
+    </table>
+    <div class="note">Costo del iPhone 16: $1.727.000 → utilidad de $223.000 (margen 11,4%). Vendido el 24 Dic 2026 junto con un marranito y un cable tipo C (incluidos en el precio). Aún falta cobrar $100.000 a Valeria Ramírez.</div>
+  </div>
+  <div class="box">
+    <div class="bh">Costo del iPhone 16 <em>Comprado el 23 Dic 2026 · vendido</em></div>
+    <table>
+      <thead><tr><th style="text-align:left">Concepto</th><th style="text-align:left">Cómo se pagó</th><th>Valor</th></tr></thead>
+      <tbody>
+      <tr><td>Compra del equipo (iPhone 16 128GB, batería 91%)</td><td>$1.000.000 préstamo de Felipe Vargas + $450.000 de la caja</td><td class="r">$1.450.000</td></tr>
+      <tr><td>Cambio de pantalla (la original estaba rayada)</td><td>$20.000 efectivo + $145.000 pago posterior (caja) + $100.000 préstamo de Daniela Leal</td><td class="r">$265.000</td></tr>
+      <tr><td>Accesorios incluidos en la venta (marranito $6.000 + cable tipo C $6.000)</td><td>Inventario</td><td class="r">$12.000</td></tr>
+      <tr class="rtot"><td colspan="2"><strong>COSTO TOTAL DEL EQUIPO</strong></td><td class="r"><strong>$1.727.000</strong></td></tr>
+      </tbody>
+    </table>
+    <div class="note">Se vendió en $1.950.000 → utilidad de $223.000 (margen 11,4%). Los $64.500 de comida y transporte de la compra no se sumaron al costo del equipo: se registraron como gasto operacional del día.</div>
+  </div>
+  <div class="box">
+    <div class="bh">Gastos Operacionales del Día <em>22 Dic 2026</em></div>
+    <table>
+      <thead><tr><th style="text-align:left">Concepto</th><th>Valor</th></tr></thead>
+      <tbody>
+      <tr><td>Combustible</td><td class="r">$20.000</td></tr>
+      <tr><td>Pago al empleado / auxiliar</td><td class="r">$10.000</td></tr>
+      <tr><td>Comida</td><td class="r">$4.000</td></tr>
+      <tr class="rtot"><td><strong>TOTAL GASTOS</strong></td><td class="r"><strong>$34.000</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="box">
+    <div class="bh">Gastos Operacionales del Día <em>23 Dic 2026</em></div>
+    <table>
+      <thead><tr><th style="text-align:left">Concepto</th><th>Valor</th></tr></thead>
+      <tbody>
+      <tr><td>Comida y transporte de la compra del iPhone 16</td><td class="r">$64.500</td></tr>
+      <tr class="rtot"><td><strong>TOTAL GASTOS</strong></td><td class="r"><strong>$64.500</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="box">
+    <div class="bh">Gastos Financieros <em>24 Dic 2026</em></div>
+    <table>
+      <thead><tr><th style="text-align:left">Concepto</th><th>Valor</th></tr></thead>
+      <tbody>
+      <tr><td>Multa del banco al pagar la deuda de Daniela Leal</td><td class="r">$15.000</td></tr>
+      <tr class="rtot"><td><strong>TOTAL GASTOS FINANCIEROS</strong></td><td class="r"><strong>$15.000</strong></td></tr>
+      </tbody>
+    </table>
+    <div class="note">Es un costo del banco, no del equipo: se registra como gasto y no se suma al costo del iPhone ni al valor de la deuda.</div>
+  </div>
+  <div class="box">
+    <div class="bh">Movimientos de Caja <em>Desde el inicio · saldo inicial $0</em></div>
+    <table>
+      <thead><tr><th style="text-align:left">Concepto</th><th>Valor</th></tr></thead>
+      <tbody>
+      <tr><td>Saldo inicial</td><td class="r">$0</td></tr>
+      <tr><td class="i1">+ Aporte de capital (supuesto, para comprar el iPhone #1)</td><td class="r">+$270.000</td></tr>
+      <tr><td class="i1">− Compra iPhone 11 #1</td><td class="r">($270.000)</td></tr>
+      <tr><td class="i1">+ Aporte de capital (supuesto, para cargadores, cables y vidrios)</td><td class="r">+$243.000</td></tr>
+      <tr><td class="i1">− Compra de cargadores, cables y vidrios</td><td class="r">($243.000)</td></tr>
+      <tr><td class="i1">+ Cobro venta iPhone 11 #1</td><td class="r">+$436.000</td></tr>
+      <tr><td class="i1">+ Aporte del dueño: pantalla y backover del iPhone #2</td><td class="r">+$200.000</td></tr>
+      <tr><td class="i1">− Pantalla y backover del iPhone #2 (pagados por el dueño)</td><td class="r">($200.000)</td></tr>
+      <tr><td class="i1">− Mano de obra y batería del iPhone #2 (de la caja)</td><td class="r">($110.000)</td></tr>
+      <tr><td class="i1">+ Cobro venta iPhone 11 #2</td><td class="r">+$400.000</td></tr>
+      <tr><td class="i1">− Gastos operacionales del 22 Dic</td><td class="r">($34.000)</td></tr>
+      <tr class="rsub"><td><strong>Saldo de caja al 22 Dic</strong></td><td class="r"><strong>$692.000</strong></td></tr>
+      <tr><td class="i1">+ Préstamo de Felipe Vargas (para comprar el iPhone 16)</td><td class="r">+$1.000.000</td></tr>
+      <tr><td class="i1">+ Préstamo de Daniela Leal (parte de la pantalla del iPhone 16)</td><td class="r">+$100.000</td></tr>
+      <tr><td class="i1">− Compra iPhone 16</td><td class="r">($1.450.000)</td></tr>
+      <tr><td class="i1">− Cambio de pantalla iPhone 16 ($20.000 efectivo + $145.000 pago posterior + $100.000 con el préstamo de Daniela)</td><td class="r">($265.000)</td></tr>
+      <tr><td class="i1">− Comida y transporte de la compra (23 Dic)</td><td class="r">($64.500)</td></tr>
+      <tr class="rsub"><td><strong>Saldo de caja al 23 Dic</strong></td><td class="r"><strong>$12.500</strong></td></tr>
+      <tr><td class="i1">+ Cobro en dinero de la venta del iPhone 16 (24 Dic)</td><td class="r">+$1.500.000</td></tr>
+      <tr class="rsub"><td><strong>Saldo de caja antes de pagar las deudas</strong></td><td class="r"><strong>$1.512.500</strong></td></tr>
+      <tr><td class="i1">− Pago préstamo Felipe Vargas (24 Dic)</td><td class="r">($1.000.000)</td></tr>
+      <tr><td class="i1">− Pago préstamo Daniela Leal (24 Dic)</td><td class="r">($100.000)</td></tr>
+      <tr><td class="i1">− Multa del banco por el pago a Daniela Leal (24 Dic)</td><td class="r">($15.000)</td></tr>
+      <tr class="rfin"><td><strong>SALDO DE CAJA (calculado)</strong></td><td class="r"><strong>$397.500</strong></td></tr>
+      </tbody>
+    </table>
+    <div class="note">Los repuestos nuevos (puerto de carga y batería al 68%) no tuvieron costo, por lo que no generan movimiento de caja. Del 23 Dic: se asume que los $100.000 de Daniela pasaron por la caja y se usaron para pagar la pantalla; el efecto neto en caja es el mismo si ella pagó directamente al técnico. El iPhone 11 blanco recibido ($350.000) y el saldo por cobrar ($100.000) no mueven la caja.</div>
+  </div>
+</div>
+
+<!-- BALANCE GENERAL -->
+<div class="pane" id="tab-bg">
+  <div class="g2">
+    <div class="box box0">
+      <div class="bh">ACTIVOS <em>Al 25 Dic 2026</em></div>
+      <table><tbody>
+        <tr class="rg"><td colspan="2">Activo Corriente</td></tr>
+        <tr><td class="i1">Caja y Equivalentes <span class="chip cs">Nota 3</span></td><td class="r">$397.500</td></tr>
+        <tr><td class="i1">Cuentas por cobrar — Valeria Ramírez, saldo venta iPhone 16 <span class="chip cs">Nota 12</span></td><td class="r">$100.000</td></tr>
+        <tr class="rsub"><td><strong>Total Activo Corriente</strong></td><td class="r"><strong>$497.500</strong></td></tr>
+        <tr class="rg"><td colspan="2">Inventarios <span style="letter-spacing:0;text-transform:none;color:var(--i3)">Nota 4</span></td></tr>
+        <tr><td class="i1">iPhones en stock — 1 ud. (iPhone 11 blanco 128GB)</td><td class="r">$350.000</td></tr>
+        <tr><td class="i1">Cargadores, marranitos y cables — 9 uds.</td><td class="r">$114.000</td></tr>
+        <tr><td class="i1">Vidrios templados — 34 uds.</td><td class="r">$102.000</td></tr>
+        <tr><td class="i1">Repuestos — 2 puertos de carga y 1 batería — 3 uds. <span class="chip cd">sin costo</span></td><td class="r">$0</td></tr>
+        <tr class="rsub"><td><strong>Total Inventarios</strong></td><td class="r"><strong>$566.000</strong></td></tr>
+        <tr class="rfin"><td><strong>TOTAL ACTIVOS</strong></td><td class="r"><strong>$1.063.500</strong></td></tr>
+      </tbody></table>
+    </div>
+    <div class="box box0">
+      <div class="bh">PASIVOS Y PATRIMONIO</div>
+      <table><tbody>
+        <tr class="rg"><td colspan="2">Pasivo Corriente <span style="letter-spacing:0;text-transform:none;color:var(--i3)">Nota 10</span></td></tr>
+        <tr><td class="i1"><span class="mu" style="text-decoration:line-through">Préstamo Felipe Vargas</span> <span class="chip ck">✓ Pagado</span></td><td class="r mu">—</td></tr>
+        <tr><td class="i1"><span class="mu" style="text-decoration:line-through">Préstamo Daniela Leal</span> <span class="chip ck">✓ Pagado</span></td><td class="r mu">—</td></tr>
+        <tr class="rsub"><td><strong>Total Pasivos</strong></td><td class="r"><strong>$0</strong></td></tr>
+        <tr class="rg"><td colspan="2">Patrimonio <span style="letter-spacing:0;text-transform:none;color:var(--i3)">Nota 6</span></td></tr>
+        <tr><td class="i1">Capital aportado (supuesto)</td><td class="r">$713.000</td></tr>
+        <tr><td class="i1">Utilidad Acumulada</td><td class="r"><strong>$350.500</strong></td></tr>
+        <tr class="rsub"><td><strong>Total Patrimonio</strong></td><td class="r"><strong>$1.063.500</strong></td></tr>
+        <tr class="rfin"><td><strong>TOTAL PAS. + PATRIMONIO</strong></td><td class="r"><strong>$1.063.500</strong></td></tr>
+      </tbody></table>
+      <div class="chk"><span>$1.063.500 = $0 + $1.063.500</span><span>✓ CUADRA</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- RESULTADOS -->
+<div class="pane" id="tab-er">
+  <div class="box">
+    <div class="bh">Estado de Resultados <em>Inicio de operaciones – 25 Dic 2026</em></div>
+    <table><tbody>
+      <tr class="rg"><td colspan="3">Ingresos por Ventas</td></tr>
+      <tr><td class="i1">Venta iPhone 11 #1</td><td><span class="chip ck">cobrado ✓</span></td><td class="r">$436.000</td></tr>
+      <tr><td class="i1">Venta iPhone 11 #2 (con vidrio, marranito y cable)</td><td><span class="chip ck">cobrado ✓</span></td><td class="r">$400.000</td></tr>
+      <tr><td class="i1">Venta iPhone 16 128GB (efectivo + iPhone 11 recibido + saldo por cobrar)</td><td><span class="chip cd">saldo $100.000</span></td><td class="r">$1.950.000</td></tr>
+      <tr class="rsub"><td colspan="2"><strong>Total Ventas</strong></td><td class="r"><strong>$2.786.000</strong></td></tr>
+      <tr class="rg"><td colspan="3">Costo de Ventas</td></tr>
+      <tr><td class="i1">Costo iPhone 11 #1</td><td></td><td class="r">($270.000)</td></tr>
+      <tr><td class="i1">Reparación iPhone 11 #2 (pantalla, backover, mano de obra y batería)</td><td></td><td class="r">($310.000)</td></tr>
+      <tr><td class="i1">Accesorios incluidos en la venta del iPhone #2</td><td></td><td class="r">($15.000)</td></tr>
+      <tr><td class="i1">Costo iPhone 16 (compra $1.450.000 + cambio de pantalla $265.000 + accesorios incluidos $12.000)</td><td></td><td class="r">($1.727.000)</td></tr>
+      <tr class="rsub"><td colspan="2"><strong>Total Costo de Ventas</strong></td><td class="r"><strong>($2.322.000)</strong></td></tr>
+      <tr class="rtot"><td colspan="2"><strong>UTILIDAD BRUTA</strong> <span style="font-size:10px;font-weight:400;color:var(--i3)">Margen 16,7%</span></td><td class="r"><strong>$464.000</strong></td></tr>
+      <tr class="rg"><td colspan="3">Gastos Operacionales</td></tr>
+      <tr><td class="i1">Combustible</td><td></td><td class="r">($20.000)</td></tr>
+      <tr><td class="i1">Pago al empleado / auxiliar</td><td></td><td class="r">($10.000)</td></tr>
+      <tr><td class="i1">Comida</td><td></td><td class="r">($4.000)</td></tr>
+      <tr><td class="i1">Comida y transporte de la compra del iPhone 16 <span class="mu">(23 Dic)</span></td><td></td><td class="r">($64.500)</td></tr>
+      <tr class="rsub"><td colspan="2"><strong>Total Gastos Operacionales</strong></td><td class="r"><strong>($98.500)</strong></td></tr>
+      <tr class="rtot"><td colspan="2"><strong>UTILIDAD OPERACIONAL</strong></td><td class="r"><strong>$365.500</strong></td></tr>
+      <tr class="rg"><td colspan="3">Gastos Financieros</td></tr>
+      <tr><td class="i1">Multa del banco al pagar la deuda de Daniela Leal</td><td></td><td class="r">($15.000)</td></tr>
+      <tr class="rsub"><td colspan="2"><strong>Total Gastos Financieros</strong></td><td class="r"><strong>($15.000)</strong></td></tr>
+      <tr class="rfin"><td colspan="2"><strong>UTILIDAD NETA ACUMULADA</strong></td><td class="r"><strong>$350.500</strong></td></tr>
+    </tbody></table>
+    <div class="note">Margen neto de 12,6% sobre ventas. ROI de 20,0% sobre el costo de los equipos vendidos ($464.000 ÷ $2.322.000) y de 49,2% sobre el capital aportado ($350.500 ÷ $713.000). Los $216.000 en accesorios y los $350.000 del iPhone 11 blanco están en inventario y pasarán a costo de ventas a medida que se vendan. Los préstamos de Felipe y Daniela no tuvieron intereses, por lo que no generaron gasto financiero.</div>
+  </div>
+</div>
+
+<!-- NOTAS -->
+<div class="pane" id="tab-no">
+  <div class="nota"><div class="nh"><span><span class="nn">NOTA 1</span>Información General</span></div><div class="nb2">MyLion es un negocio de reventa de iPhones y accesorios que inicia operaciones en diciembre de 2026, partiendo de cero. Maneja equipos (iPhones), accesorios (cargadores, cables y vidrios templados) y repuestos. Fecha de corte: 25 de diciembre de 2026. El 23 de diciembre se compró un iPhone 16 con préstamos de terceros, que se vendió el 24 de diciembre recibiendo dinero, un iPhone 11 en parte de pago y un saldo por cobrar (Notas 11 y 12). Ese mismo día se pagaron los préstamos con ese dinero (Nota 10).</div></div>
+  <div class="nota"><div class="nh"><span><span class="nn">NOTA 2</span>Políticas Contables</span></div><div class="nb2"><strong>Base:</strong> NIIF para Pymes. <strong>Moneda:</strong> COP. <strong>Inventarios:</strong> se registran al costo de adquisición por unidad; cuando se compra un lote a un precio total, el costo se distribuye entre los ítems según su precio relativo habitual. <strong>Equipos reparados:</strong> el costo del equipo incluye su costo de compra más los costos de reparación (repuestos y mano de obra). <strong>Repuestos sin costo:</strong> se registran a $0 hasta que se defina su valor. <strong>Ingresos:</strong> reconocidos al momento de la venta. <strong>Accesorios entregados con un equipo:</strong> su costo se incluye en el costo de la venta de ese equipo. <strong>Gastos de la compra (comida y transporte):</strong> se llevan como gasto operacional del día y no se suman al costo del equipo. <strong>Equipos recibidos en parte de pago:</strong> entran al inventario por el valor acordado en la negociación ($350.000 el iPhone 11 blanco) y ese valor forma parte del precio de la venta. <strong>Gastos bancarios (multas y comisiones):</strong> se llevan como gasto financiero del período y no se suman al costo de los equipos ni al valor de las deudas. <strong>Préstamos de terceros:</strong> se registran como pasivo corriente por el valor recibido; los pactados sin intereses no generan gasto financiero.</div></div>
+  <div class="nota"><div class="nh"><span><span class="nn">NOTA 3</span>Caja y Equivalentes</span><span>$397.500</span></div><div class="nb2">Saldo calculado al 25 de diciembre de 2026: saldo del 23 de diciembre ($12.500) + dinero recibido por la venta del iPhone 16 ($1.500.000, confirmado como ingresado completo a la caja) − pago del préstamo de Felipe Vargas ($1.000.000) − pago del préstamo de Daniela Leal ($100.000) − multa del banco por ese pago ($15.000) = <strong>$397.500</strong> (los pagos de los préstamos y la multa fueron el 24 de diciembre, el mismo día de la venta). El saldo del 23 de diciembre venía de: saldo del 22 de diciembre ($692.000) + préstamos recibidos ($1.100.000) − compra del iPhone 16 ($1.450.000) − cambio de pantalla ($265.000) − comida y transporte de la compra ($64.500). Se asume que los $450.000 de la compra que no cubrió el préstamo de Felipe salieron de la caja. El iPhone 11 blanco recibido ($350.000) y el saldo por cobrar ($100.000) no mueven la caja. <strong>Saldo pendiente de verificar contra efectivo o extracto.</strong></div></div>
+  <div class="nota"><div class="nh"><span><span class="nn">NOTA 4</span>Inventarios</span><span>$566.000 · 47 unidades</span></div><div class="nb2"><strong>Equipos (1 ud., $350.000):</strong> iPhone 11 blanco de 128GB recibido en parte de pago de la venta del iPhone 16, valorado en $350.000; precio de venta estimado de $500.000. El iPhone 16 ya fue vendido y salió del inventario. <strong>Cargadores y cables (9 uds., $114.000):</strong> 8 cargadores Apple Lightning genéricos completos a $13.500 ($108.000) y 1 cable Lightning a $6.000. El marranito y el cable tipo C que quedaban salieron con el iPhone 16. <strong>Vidrios templados (34 uds., $102.000):</strong> 9 de iPhone 13, 15 de iPhone 12 (compatibles con 12 Pro) y 10 de iPhone 11 (compatibles con XR), todos a $3.000. <strong>Repuestos (3 uds., $0):</strong> 2 puertos de carga de iPhone 11 y 1 batería al 68%. Los costos unitarios de los accesorios son estimados dentro del total real de $243.000.</div></div>
+  <div class="nota"><div class="nh"><span><span class="nn">NOTA 5</span>Repuestos</span></div><div class="nb2">Los repuestos se mantienen separados del inventario de venta, porque solo se usan si surge una venta o si un equipo disponible requiere esa reparación. A la fecha hay 2 puertos de carga de iPhone 11 (uno de ellos conseguido el 22 de diciembre) y 1 batería al 68% (conseguida el 22 de diciembre), todos sin costo registrado. Al usarse, su costo se cargará al equipo correspondiente.</div></div>
+  <div class="nota"><div class="nh"><span><span class="nn">NOTA 6</span>Patrimonio y Supuestos</span><span>$1.063.500</span></div><div class="nb2">El patrimonio incluye un capital aportado de $713.000, compuesto por los supuestos aportes para el iPhone #1 ($270.000) y los accesorios ($243.000), más $200.000 que el dueño puso directamente para la pantalla y el backover del iPhone #2. La utilidad acumulada es de $350.500 ($207.000 al 22 de diciembre, menos $64.500 de gastos del 23 de diciembre, más $223.000 de utilidad de la venta del iPhone 16, menos $15.000 de multa bancaria). El patrimonio total es de $1.063.500. Se asume que los $200.000 del dueño son un aporte de capital y no un préstamo por devolver; si debieran devolverse, pasarían a ser una deuda y el patrimonio bajaría en esa cifra. No se ha definido distribución entre socios.</div></div>
+  <div class="nota"><div class="nh"><span><span class="nn">NOTA 7</span>Pendientes por Definir</span></div><div class="nb2">1) Costos reales por unidad de los accesorios (hoy estimados dentro del total de $243.000). 2) Costos de los repuestos, hoy en $0. 3) Precio de venta de cada accesorio. 4) Fecha exacta de la venta del iPhone #1 y forma de pago. 5) Capital real aportado por los socios y condición de los $200.000 del dueño. 6) Verificación del saldo de caja contra extracto o efectivo. 7) Confirmar si el cargo bancario de $15.000 fue multa o comisión por la transferencia. 8) Cobro del saldo de $100.000 a Valeria Ramírez. 9) Venta del iPhone 11 blanco (precio estimado $500.000) y verificación de su estado y batería.</div></div>
+  <div class="nota"><div class="nh"><span><span class="nn">NOTA 8</span>Método de Distribución del Costo</span><span>$243.000</span></div><div class="nb2">El lote de cargadores, cables y vidrios costó $243.000 en total. Para asignar un costo a cada ítem se usaron precios relativos habituales: cargador completo $13.500, marranito $6.000, cable Lightning $6.000, cable tipo C $6.000 y vidrio templado $3.000. La suma es exactamente $243.000. Al conocerse los precios reales se reemplazan estos valores, sin que cambie el total del lote. De este lote salieron $15.000 con la venta del iPhone #2 y $12.000 con la del iPhone 16 (marranito y cable tipo C), y quedan $216.000 en inventario.</div></div>
+  <div class="nota"><div class="nh"><span><span class="nn">NOTA 9</span>Costo del iPhone 11 #2</span><span>$325.000</span></div><div class="nb2">El iPhone 11 #2 no tuvo costo de compra, pero requirió reparación por $310.000: pantalla $140.000 y backover $60.000 (ambos pagados directamente por el dueño, $200.000 en total, reconocidos como aporte de capital), y mano de obra de instalación del backover $20.000 y batería $90.000 (pagadas de la caja, $110.000 en total). Se vendió el 22 de diciembre de 2026 por $400.000 junto con 1 vidrio templado de iPhone 11, 1 marranito y 1 cable Lightning, incluidos en el precio. El costo estimado de esos accesorios ($15.000) se sumó al costo de la venta: costo total $325.000, utilidad $75.000 y margen de 18,8%.</div></div>
+  <div class="nota"><div class="nh"><span><span class="nn">NOTA 10</span>Préstamos Recibidos — Pagados</span><span>$0 saldo</span></div><div class="nb2"><strong>Felipe Vargas — $1.000.000:</strong> préstamo recibido el 23 de diciembre de 2026 para comprar el iPhone 16. Sin intereses. Estaba pactado para pagarse a más tardar el lunes 28 de diciembre; <strong>ya fue pagado</strong>. <strong>Daniela Leal — $100.000:</strong> préstamo recibido el 23 de diciembre de 2026 para completar el pago del cambio de pantalla del iPhone 16 ($265.000 = $20.000 en efectivo + $145.000 pagados después + $100.000 de este préstamo). Sin intereses. Estaba pactado para pagarse a más tardar el lunes 28 de diciembre; <strong>ya fue pagado</strong>. Ambos se pagaron el 24 de diciembre de 2026, el mismo día de la venta del iPhone 16, con el dinero recibido y antes del vencimiento: salida de caja por los préstamos de $1.100.000, más $15.000 de multa del banco por el pago a Daniela (Nota 13). A la fecha el negocio no tiene deudas.</div></div>
+  <div class="nota"><div class="nh"><span><span class="nn">NOTA 11</span>Costo y Venta del iPhone 16</span><span>$1.950.000</span></div><div class="nb2">El 23 de diciembre de 2026 se compró un iPhone 16 de 128GB, en muy buen estado y con batería al 91%, por $1.450.000. Tenía la pantalla un poco rayada y se cambió por $265.000. Se entregó con un marranito y un cable tipo C incluidos en el precio; su costo estimado ($12.000) se suma al costo de la venta. Costo total del equipo: compra $1.450.000 + pantalla $265.000 + accesorios $12.000 = <strong>$1.727.000</strong>. Los $64.500 de comida y transporte de la compra se registraron como gasto operacional y no forman parte del costo (si se capitalizaran, el costo sería de $1.791.500 y la utilidad de $158.500). El equipo se vendió el 24 de diciembre de 2026 por <strong>$1.950.000</strong>: utilidad de <strong>$223.000</strong>, margen de 11,4% sobre la venta y ROI de 12,9% sobre el costo. La venta se esperaba en $1.900.000; se logró $50.000 más.</div></div>
+  <div class="nota"><div class="nh"><span><span class="nn">NOTA 12</span>Pago en Especie y Saldo por Cobrar</span><span>$450.000</span></div><div class="nb2">El 24 de diciembre de 2026 se vendió el iPhone 16 a Valeria Ramírez. El precio ($1.950.000) se recibió así: <strong>$1.500.000</strong> en dinero (ingresó a la caja), un <strong>iPhone 11 blanco de 128GB</strong> recibido en parte de pago y valorado en <strong>$350.000</strong>, y un <strong>saldo de $100.000</strong> pendiente de cobro (cuenta por cobrar). El iPhone 11 entra al inventario por $350.000 y se espera venderlo en $500.000 (utilidad proyectada de $150.000, margen de 30,0% y ROI de 42,9%), utilidad que no se reconoce hasta que se venda. Si finalmente se vende por menos de $350.000 habría una pérdida en esa operación. El saldo de $100.000 lo debe <strong>Valeria Ramírez</strong> (compradora); la fecha de cobro está pendiente.</div></div>
+  <div class="nota"><div class="nh"><span><span class="nn">NOTA 13</span>Gasto Financiero — Multa Bancaria</span><span>$15.000</span></div><div class="nb2">Al pagar el préstamo de Daniela Leal, el banco cobró una multa de <strong>$15.000</strong>. Se registra como <strong>gasto financiero</strong> y no como costo del iPhone 16, porque no es necesario para comprar ni arreglar el equipo: es un costo de mover el dinero. Tampoco se suma a la deuda, que se pagó completa ($100.000). Efectos: reduce en $15.000 la utilidad neta, la caja y el patrimonio. Se pagó el 24 de diciembre de 2026, el mismo día de la venta del iPhone 16, y se asume que salió de la caja del negocio. Pendiente confirmar si fue una multa o una comisión por la transferencia.</div></div>
+</div>
+
+<script>
+const M={db:0,inv:1,ve:2,bg:3,er:4,no:5};
+function S(id){
+  document.querySelectorAll('.pane').forEach(p=>p.classList.remove('on'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('on'));
+  document.getElementById('tab-'+id).classList.add('on');
+  document.querySelectorAll('.tab')[M[id]].classList.add('on');
+}
+</script>
+</body>
+</html>
